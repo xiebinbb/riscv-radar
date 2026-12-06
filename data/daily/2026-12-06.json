@@ -1,0 +1,1179 @@
+{
+  "generated_at": "2026-12-06T07:44:41.143160+00:00",
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "5067bd170e4971c9",
+      "title": "SALTyRN: An End-to-End Tool for Verified and Optimized Neon-to-RVV Kernel Translation",
+      "url": "https://arxiv.org/abs/2612.01113v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-01T06:50:19+00:00",
+      "summary": "Modern CPUs rely on SIMD extensions to accelerate data-parallel workloads, but optimized intrinsic code remains difficult to port across vector ISAs. Arm Neon exposes fixed-size vector operations, whereas RISC-V Vector (RVV) uses a vector-length-agnostic execution model, so migration requires changes to loop structure, tail handling, and intrinsic selection. Manual rewriting is slow and error-prone, while existing portable approaches do not provide automated Neon-to-RVV translation with formal correctness checking. In this tool paper, we present SALTyRN, an end-to-end tool for AI-assisted Neon-to-RVV translation. SALTyRN first uses structured prompts with architectural constraints and intrinsics semantics to generate compilable RVV candidates, using compiler feedback for iterative repair. It then checks bounded semantic equivalence using SMT-based symbolic execution over modeled Neon and RVV intrinsic semantics. Finally, the verified RVV baselines are optimized against the Saturn RVV backend using compilation, correctness, and performance feedback, with the final optimized candidate symbolically re-verified before acceptance. We evaluate SALTyRN on 35 XNNPack kernels with both Neon implementations and handwritten RVV baselines. The generated RVV kernels pass bounded equivalence checks across representative batch sizes. At VLEN=512, optimized RVV kernels achieve per-kernel geometric-mean speedups over the evaluated workload sizes of up to $3.3\\times$ over handwritten RVV and up to $28.3\\times$ over state-of-the-art baselines, demonstrating a practical path toward correctness-aware and performance-conscious SIMD kernel migration.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ],
+      "entities": [],
+      "score": 2.61,
+      "title_zh": "SALTyRN: An End-to-End Tool for Verified and Optimized Neon-to-RVV Kernel Translation",
+      "summary_zh": "Modern CPUs rely on SIMD extensions to accelerate data-parallel workloads, but optimized intrinsic code remains difficult to port across vector ISAs. Arm Neon exposes fixed-size vector operations, whereas RISC-V Vector (RVV) uses a vector-length-agnostic execution model, so migration requires changes to loop structure, tail handling, and intrinsic selection. Manual rewriting is slow and error-prone, while existing portable approaches do not provide automated Neon-to-RVV translation with formal correctness checking. In this tool paper, we present SALTyRN, an end-to-end tool for AI-assisted Neon-to-RVV translation. SALTyRN first uses structured prompts with architectural constraints and intrinsics semantics to generate compilable RVV candidates, using compiler feedback for iterative repair. It then checks bounded semantic equivalence using SMT-based symbolic execution over modeled Neon and RVV intrinsic semantics. Finally, the verified RVV baselines are optimized against the Saturn RVV backend using compilation, correctness, and performance feedback, with the final optimized candidate symbolically re-verified before acceptance. We evaluate SALTyRN on 35 XNNPack kernels with both Neon implementations and handwritten RVV baselines. The generated RVV kernels pass bounded equivalence checks across representative batch sizes. At VLEN=512, optimized RVV kernels achieve per-kernel geometric-mean speedups over the evaluated workload sizes of up to $3.3\\times$ over handwritten RVV and up to $28.3\\times$ over state-of-the-art baselines, demonstrating a practical path toward correctness-aware and performance-conscious SIMD kernel migration.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ]
+    },
+    {
+      "id": "aec707b28cd54c79",
+      "title": "Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors",
+      "url": "https://arxiv.org/abs/2611.31937v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-24T04:41:59+00:00",
+      "summary": "Some key execution states in large language model inference persist across multiple instructions and are difficult to express and exploit within RVV semantics centered on individual operations. We define specialization boundaries according to data-state lifetimes and propose Quantized Block Streams (QBS) and Attention/KV Context (AKV) while preserving RVV programmability. QBS organizes native-block format processing, block traversal, integer computation, and ordered FP32 accumulation into a unified execution process, whereas AKV maintains local K/V residency and supplies operand views aligned with the computation direction while leaving Attention arithmetic on RVV. Cycle-accurate RTL evaluation shows that QBS achieves geometric-mean speedups of 35.68x and 51.34x for projection Compute and Matmul, respectively, while AKV achieves a 1.45x geometric-mean speedup over Tiled RVV for Decode Attention. Compared with the baseline, the complete design increases total area by 12.65%; on the evaluated projection workloads, throughput per area and energy efficiency improve by 46.63x and 19.78x, respectively. Further evaluation demonstrates applicability across multiple block-quantization formats and across models with different Attention organizations.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ],
+      "entities": [],
+      "score": 2.61,
+      "title_zh": "Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors",
+      "summary_zh": "Some key execution states in large language model inference persist across multiple instructions and are difficult to express and exploit within RVV semantics centered on individual operations. We define specialization boundaries according to data-state lifetimes and propose Quantized Block Streams (QBS) and Attention/KV Context (AKV) while preserving RVV programmability. QBS organizes native-block format processing, block traversal, integer computation, and ordered FP32 accumulation into a unified execution process, whereas AKV maintains local K/V residency and supplies operand views aligned with the computation direction while leaving Attention arithmetic on RVV. Cycle-accurate RTL evaluation shows that QBS achieves geometric-mean speedups of 35.68x and 51.34x for projection Compute and Matmul, respectively, while AKV achieves a 1.45x geometric-mean speedup over Tiled RVV for Decode Attention. Compared with the baseline, the complete design increases total area by 12.65%; on the evaluated projection workloads, throughput per area and energy efficiency improve by 46.63x and 19.78x, respectively. Further evaluation demonstrates applicability across multiple block-quantization formats and across models with different Attention organizations.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ]
+    },
+    {
+      "id": "6a805a39f1483a1d",
+      "title": "VEGA: A Scalable Software-Hardware Co-design for Genome Alignment using RVV Extension",
+      "url": "https://arxiv.org/abs/2611.28741v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-21T11:22:43+00:00",
+      "summary": "Dynamic programming (DP)-based genome sequence analysis is fundamental to computational genomics, but it remains computationally intensive as genomic data volumes continue to outpace Moore's Law. Existing hardware accelerators often sacrifice programmability and scalability across diverse alignment algorithms. In this work, we present VEGA, a scalable software-hardware co-design that accelerates genome alignment using RISC-V Vector extensions. VEGA introduces specialized vector instructions and three key innovations: a Forefront Stationary dataflow that minimizes off-chip memory access, intersequence parallelism that maximizes SIMD lane utilization, and custom ISA extensions that accelerate core alignment operations. Evaluations show that VEGA achieves up to 15.1x and 9.7x speedups for Edit Distance and Smith-Waterman algorithms over the Ara2-RVV vector baseline, sustaining 10.2x and 6.7x gains for 10kbp sequences. Post-synthesis results indicate only 1.0% area overhead compared to a standard RISC-V core, with performance-per-area efficiency rivaling specialized ASICs. VEGA thus achieves a balanced advancement in efficiency, programmability, and scalability for genome sequence alignment.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ],
+      "entities": [],
+      "score": 2.61,
+      "title_zh": "VEGA: A Scalable Software-Hardware Co-design for Genome Alignment using RVV Extension",
+      "summary_zh": "Dynamic programming (DP)-based genome sequence analysis is fundamental to computational genomics, but it remains computationally intensive as genomic data volumes continue to outpace Moore's Law. Existing hardware accelerators often sacrifice programmability and scalability across diverse alignment algorithms. In this work, we present VEGA, a scalable software-hardware co-design that accelerates genome alignment using RISC-V Vector extensions. VEGA introduces specialized vector instructions and three key innovations: a Forefront Stationary dataflow that minimizes off-chip memory access, intersequence parallelism that maximizes SIMD lane utilization, and custom ISA extensions that accelerate core alignment operations. Evaluations show that VEGA achieves up to 15.1x and 9.7x speedups for Edit Distance and Smith-Waterman algorithms over the Ara2-RVV vector baseline, sustaining 10.2x and 6.7x gains for 10kbp sequences. Post-synthesis results indicate only 1.0% area overhead compared to a standard RISC-V core, with performance-per-area efficiency rivaling specialized ASICs. VEGA thus achieves a balanced advancement in efficiency, programmability, and scalability for genome sequence alignment.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ]
+    },
+    {
+      "id": "6a4c126306dab41a",
+      "title": "Real-Time AI Acceleration on a 2D Spatial Dataflow Architecture",
+      "url": "https://arxiv.org/abs/2611.31556v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-23T21:04:49+00:00",
+      "summary": "Machine Learning (ML) is increasingly being integrated into real-time systems, which makes the timing analysis of ML accelerators necessary. However, the most popular commercial accelerator, the Graphics Processing Unit (GPU), remains difficult to analyze as several aspects of its behavior, including scheduling of threads involved in single-instruction multiple-thread computations and memory access latency, are not fully documented. Spatial dataflow accelerators present an interesting alternative to GPUs, as they inherently support compute and memory partitioning. Data movement and computation locality are explicitly controlled by the programmer. In this work, we consider the Tenstorrent Blackhole, which is based on a commodity RISC-V architecture. It consists of a 2D grid of cores connected by Networks-on-Chip (NoCs), supporting a fully open software runtime. We profile the Blackhole platform and develop a worst-case execution time task model as a Homogeneous Synchronous Dataflow Graph. We extend this model to a preliminary analysis of multi-core workloads by considering NoC-related delays. Finally, we evaluate our model across 12,567 task configurations and workloads. Results show that the estimate derived from our model lies above the observed worst case in every configuration. For single-core workloads, the overhead is less than 100% in most cases, with a maximum of less than 200%, and for multi-core workloads, it is less than 500% using a pessimistic NoC contention analysis. This paper lays the foundations for real-time computing on a promising open accelerator design.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [
+        "Tenstorrent"
+      ],
+      "score": 2.55,
+      "title_zh": "Real-Time AI Acceleration on a 2D Spatial Dataflow Architecture",
+      "summary_zh": "Machine Learning (ML) is increasingly being integrated into real-time systems, which makes the timing analysis of ML accelerators necessary. However, the most popular commercial accelerator, the Graphics Processing Unit (GPU), remains difficult to analyze as several aspects of its behavior, including scheduling of threads involved in single-instruction multiple-thread computations and memory access latency, are not fully documented. Spatial dataflow accelerators present an interesting alternative to GPUs, as they inherently support compute and memory partitioning. Data movement and computation locality are explicitly controlled by the programmer. In this work, we consider the Tenstorrent Blackhole, which is based on a commodity RISC-V architecture. It consists of a 2D grid of cores connected by Networks-on-Chip (NoCs), supporting a fully open software runtime. We profile the Blackhole platform and develop a worst-case execution time task model as a Homogeneous Synchronous Dataflow Graph. We extend this model to a preliminary analysis of multi-core workloads by considering NoC-related delays. Finally, we evaluate our model across 12,567 task configurations and workloads. Results show that the estimate derived from our model lies above the observed worst case in every configuration. For single-core workloads, the overhead is less than 100% in most cases, with a maximum of less than 200%, and for multi-core workloads, it is less than 500% using a pessimistic NoC contention analysis. This paper lays the foundations for real-time computing on a promising open accelerator design.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "2f059801b2110565",
+      "title": "Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications",
+      "url": "https://www.cnx-software.com/2026/11/25/graperain-allwinner-a733-system-on-module-and-development-board/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-11-25T13:46:43+00:00",
+      "summary": "Graperain has recently launched the GR_A733_CV1 system-on-module powered by the Allwinner A733 octa-core Cortex-A76/A55 Edge AI SoC with a 3 TOPS NPU, and paired with up to 16GB DDR5 and up to 256GB eMMC flash or UFS storage. The company also introduced the GR_A733MB_V1.1 carrier and development board for the module, featuring HDMI, MIPI DSI, and DP USB-C display interfaces, GbE, WiFi 6, and Bluetooth 5.4 connectivity, various USB ports, UART connectors, a GPIO header, and more. Graperain GR_A733_CV1 – Allwinner A733 system-on-module Graperain GR_A733_CV1 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Single-core RISC-V E902 real-time core GPU – Imagination Technologies BXM-4-64 MC1 GPU with support for OpenGL ES 3.2, Vulkan 1.3, and OpenCL 3.0 VPU 4Kp60/8Kp24 H.265/VP9/AVS2 decoding, 4Kp30 H.264 decoding, 1080p60 MJPEG decoder 4Kp30 H.265/H.264 decoding, 4Kp15 MJPEG encoding AI accelerator – 3 TOPS [...] The post Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "AI accelerator",
+        "RISC-V"
+      ],
+      "entities": [
+        "Imagination Technologies"
+      ],
+      "score": 2.52,
+      "title_zh": "Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications",
+      "summary_zh": "Graperain has recently launched the GR_A733_CV1 system-on-module powered by the Allwinner A733 octa-core Cortex-A76/A55 Edge AI SoC with a 3 TOPS NPU, and paired with up to 16GB DDR5 and up to 256GB eMMC flash or UFS storage. The company also introduced the GR_A733MB_V1.1 carrier and development board for the module, featuring HDMI, MIPI DSI, and DP USB-C display interfaces, GbE, WiFi 6, and Bluetooth 5.4 connectivity, various USB ports, UART connectors, a GPIO header, and more. Graperain GR_A733_CV1 – Allwinner A733 system-on-module Graperain GR_A733_CV1 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Single-core RISC-V E902 real-time core GPU – Imagination Technologies BXM-4-64 MC1 GPU with support for OpenGL ES 3.2, Vulkan 1.3, and OpenCL 3.0 VPU 4Kp60/8Kp24 H.265/VP9/AVS2 decoding, 4Kp30 H.264 decoding, 1080p60 MJPEG decoder 4Kp30 H.265/H.264 decoding, 4Kp15 MJPEG encoding AI accelerator – 3 TOPS [...] The post Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "AI accelerator",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "6d9499fc2d4d111b",
+      "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
+      "url": "https://arxiv.org/abs/2612.05937v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-03T15:40:43+00:00",
+      "summary": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times. To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework takes physical circuits describing fault-tolerant logical primitives and uses an LLVM-based compiler to lower them into executable RISC-V assembly with vector quantum instructions that directly encode the SIMD structure of FTQC primitives. Over several optimization passes, our compiler reduces program size up to 41$\\times$ relative to a scalar ISA encoding. Our simulator extends gem5's RISC-V CPU model and adds a parameterized quantum controller model to simulate the new quantum instructions and fine-grained host-controller interactions cycle by cycle. We perform extensive design space explorations (DSEs) over $>$30,000 simulations, reducing our vector architecture's execution time up to 5.47$\\times$ via iterative fine-tuning. The vector architecture speeds up execution by up to 128$\\times$ relative to a DSE-optimized scalar baseline. Overall, our framework enables low-cost DSE and compiler-architecture co-design, while our results position vectorization as a powerful enabler of scalable FTQC execution.",
+      "tags": [
+        "LLVM",
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
+      "summary_zh": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times. To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework takes physical circuits describing fault-tolerant logical primitives and uses an LLVM-based compiler to lower them into executable RISC-V assembly with vector quantum instructions that directly encode the SIMD structure of FTQC primitives. Over several optimization passes, our compiler reduces program size up to 41$\\times$ relative to a scalar ISA encoding. Our simulator extends gem5's RISC-V CPU model and adds a parameterized quantum controller model to simulate the new quantum instructions and fine-grained host-controller interactions cycle by cycle. We perform extensive design space explorations (DSEs) over $>$30,000 simulations, reducing our vector architecture's execution time up to 5.47$\\times$ via iterative fine-tuning. The vector architecture speeds up execution by up to 128$\\times$ relative to a DSE-optimized scalar baseline. Overall, our framework enables low-cost DSE and compiler-architecture co-design, while our results position vectorization as a powerful enabler of scalable FTQC execution.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "LLVM",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "c0b3b3125727c05e",
+      "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+      "url": "https://arxiv.org/abs/2612.03752v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-02T12:39:13+00:00",
+      "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall. If that check is misconfigured or bypassed, the request reaches a fully functional IP and is served like any other. We propose \\emph{functional leasing}: the IP itself stays locked, and it performs its intended function only for a request that carries a valid, time-limited lease for that caller. We build on logic locking, turning it from a one-time activation step at manufacturing into a check made on every request. A root of trust issues each lease as a public credential encoded in a single error-correcting-code word, which carries both the key that unlocks the IP and the proof of who may use it. A small wrapper at the IP verifies the credential against a caller ID attached by trusted hardware and keeps no per-lease state; revoking a lease simply means not renewing it. Our prototype protects an AES accelerator in a Linux RISC-V SoC. A Linux application waits 31.9--32.6~$μ$s for one encryption request on the unprotected accelerator; the lease check adds an expected 1.01~$μ$s ($\\approx 3.1\\%$) to that turnaround time. In a 7~nm process, the credential decoder occupies 0.0085~mm$^2$ and the complete wrapper occupies 0.0133~mm$^2$.",
+      "tags": [
+        "RISC-V",
+        "chiplet"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+      "summary_zh": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall. If that check is misconfigured or bypassed, the request reaches a fully functional IP and is served like any other. We propose \\emph{functional leasing}: the IP itself stays locked, and it performs its intended function only for a request that carries a valid, time-limited lease for that caller. We build on logic locking, turning it from a one-time activation step at manufacturing into a check made on every request. A root of trust issues each lease as a public credential encoded in a single error-correcting-code word, which carries both the key that unlocks the IP and the proof of who may use it. A small wrapper at the IP verifies the credential against a caller ID attached by trusted hardware and keeps no per-lease state; revoking a lease simply means not renewing it. Our prototype protects an AES accelerator in a Linux RISC-V SoC. A Linux application waits 31.9--32.6~$μ$s for one encryption request on the unprotected accelerator; the lease check adds an expected 1.01~$μ$s ($\\approx 3.1\\%$) to that turnaround time. In a 7~nm process, the credential decoder occupies 0.0085~mm$^2$ and the complete wrapper occupies 0.0133~mm$^2$.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "chiplet"
+      ]
+    },
+    {
+      "id": "119a8df5ff090be7",
+      "title": "WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads",
+      "url": "https://arxiv.org/abs/2612.00754v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-01T02:25:31+00:00",
+      "summary": "A robot's data passes between DMA-capable devices and the software nodes that process it, and sits in DRAM in plaintext throughout, exposed to a compromised kernel or a rogue DMA device. Existing TEEs either shut devices out of protected memory or admit them only into a whole VM or one of two worlds, never into the domain of the individual node that consumes their data. We present WorldClave, a TEE on RISC-V WorldGuard in which one checker rule admits a node's code and its devices to the node's memory, under World IDs (WIDs) of one namespace. Giving each node a WID requires virtualizing the hardware's 32 WIDs, and we show that reclaiming a bus-level identity is a system-wide revocation: the identity's lines must be removed from every core's caches before its permission is withdrawn, and the permissions of the host and devices sharing a region must be left intact, since they cannot fault to recover them. Tracing these requirements through the hardware, we found three defects in an open WorldGuard implementation whose caches propagated WIDs incorrectly, identified an eviction channel such caches open to the host and to rogue devices and closed it in hardware, and argue that the specification must state the cache behavior a TEE relies on. We validate WorldClave on an FPGA and QEMU with ROS 2, supplying DDS inside the enclave and sharing memory among nodes and devices without the host. It blocks a compromised host, unauthorized enclaves, and unregistered devices, and wakes a waiting node 5x faster than Keystone. A SLAM and planning pipeline fed by a DMA device runs with the ROS 2 client stack unchanged, within a single-threaded subset of ROS 2.",
+      "tags": [
+        "QEMU",
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads",
+      "summary_zh": "A robot's data passes between DMA-capable devices and the software nodes that process it, and sits in DRAM in plaintext throughout, exposed to a compromised kernel or a rogue DMA device. Existing TEEs either shut devices out of protected memory or admit them only into a whole VM or one of two worlds, never into the domain of the individual node that consumes their data. We present WorldClave, a TEE on RISC-V WorldGuard in which one checker rule admits a node's code and its devices to the node's memory, under World IDs (WIDs) of one namespace. Giving each node a WID requires virtualizing the hardware's 32 WIDs, and we show that reclaiming a bus-level identity is a system-wide revocation: the identity's lines must be removed from every core's caches before its permission is withdrawn, and the permissions of the host and devices sharing a region must be left intact, since they cannot fault to recover them. Tracing these requirements through the hardware, we found three defects in an open WorldGuard implementation whose caches propagated WIDs incorrectly, identified an eviction channel such caches open to the host and to rogue devices and closed it in hardware, and argue that the specification must state the cache behavior a TEE relies on. We validate WorldClave on an FPGA and QEMU with ROS 2, supplying DDS inside the enclave and sharing memory among nodes and devices without the host. It blocks a compromised host, unauthorized enclaves, and unregistered devices, and wakes a waiting node 5x faster than Keystone. A SLAM and planning pipeline fed by a DMA device runs with the ROS 2 client stack unchanged, within a single-threaded subset of ROS 2.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "QEMU",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "af6edc1385c8229e",
+      "title": "MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog",
+      "url": "https://arxiv.org/abs/2612.04389v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-30T11:27:27+00:00",
+      "summary": "Open-source RISC-V cores like XiangShan are written in Chisel, and whose firtool backend ultimately emits flattened, monomorphized SystemVerilog (SV), which is hard to read and maintain, and unsuitable for hardware ownership. This paper presents MonteBianco, a verification-gated LLM pipeline built with Claude Code translating XiangShan Kunminghu (MinimalConfig, commit 8604d87ff) into readable, synthesizable SV. 724 Chisel classes and 1,842 FIRRTL modules became 695 design SV modules, 30 verification companions, and 480 packages (6.2x smaller), with 1,617 unbounded Sequential Equivalence Checking (SEC) proofs and zero failures. Cheshire integration and a Spike lock-step RVA23 campaign (88.88% expression coverage, 0 divergences in 7,600 pairs) verified fidelity and found 55 bugs present in the design.",
+      "tags": [
+        "RISC-V",
+        "RVA23"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog",
+      "summary_zh": "Open-source RISC-V cores like XiangShan are written in Chisel, and whose firtool backend ultimately emits flattened, monomorphized SystemVerilog (SV), which is hard to read and maintain, and unsuitable for hardware ownership. This paper presents MonteBianco, a verification-gated LLM pipeline built with Claude Code translating XiangShan Kunminghu (MinimalConfig, commit 8604d87ff) into readable, synthesizable SV. 724 Chisel classes and 1,842 FIRRTL modules became 695 design SV modules, 30 verification companions, and 480 packages (6.2x smaller), with 1,617 unbounded Sequential Equivalence Checking (SEC) proofs and zero failures. Cheshire integration and a Spike lock-step RVA23 campaign (88.88% expression coverage, 0 divergences in 7,600 pairs) verified fidelity and found 55 bugs present in the design.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RVA23"
+      ]
+    },
+    {
+      "id": "6862ec2f06ddd5ca",
+      "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+      "url": "https://arxiv.org/abs/2611.38811v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-28T13:16:46+00:00",
+      "summary": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip design and verification, keeping proprietary RTL and waveforms local for R&D privacy while uniting local speed with bounded cloud reasoning for stronger effectiveness. VeriSegue triggers handoff via control-flow velocity ($γ_{\\mathrm{cf}}$) and returns deep contexts to local rollouts at zero extra cloud cost; Stage 2 integrates backward-slice CF-UCB scheduling, constructor synthesis (SynLib), hybrid formal/trace inversion (TraceSMT), and boundary batching under a three-oracle gate. Across five open-source RTL designs (RocketChip, SonicBOOM, Gemmini, AxCore, and unseen CVA6), eight LLMs, and Verilator/VCS, Stage-1 GRPO outperforms masked GenHuzz PPO on all five VCS metrics in 1.96x less time. Under equal wall-clock horizons, VeriSegue wins 5/5 seeds ($p=0.0079$) over FLAME on every target, lifting real RTL coverage by +20.2%-41.4% (+9.17 pp VCS Score), reaching 100% zero-shot CVA6 functional closure, and cutting accelerator cost by 4.1x-4.5x (9.0/10 AxCore defects). Differential triage exposes 20 new root causes (11 RTL bugs and live 0-day GEM-D8), 53 silent Gemmini escapes, and a formally checked 45 nm AxCore patch eliminating a -47.8 pp ImageNet-1K ResNet-18 collapse and 100% quantized-LLM NaN failure.",
+      "tags": [
+        "AI accelerator",
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+      "summary_zh": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip design and verification, keeping proprietary RTL and waveforms local for R&D privacy while uniting local speed with bounded cloud reasoning for stronger effectiveness. VeriSegue triggers handoff via control-flow velocity ($γ_{\\mathrm{cf}}$) and returns deep contexts to local rollouts at zero extra cloud cost; Stage 2 integrates backward-slice CF-UCB scheduling, constructor synthesis (SynLib), hybrid formal/trace inversion (TraceSMT), and boundary batching under a three-oracle gate. Across five open-source RTL designs (RocketChip, SonicBOOM, Gemmini, AxCore, and unseen CVA6), eight LLMs, and Verilator/VCS, Stage-1 GRPO outperforms masked GenHuzz PPO on all five VCS metrics in 1.96x less time. Under equal wall-clock horizons, VeriSegue wins 5/5 seeds ($p=0.0079$) over FLAME on every target, lifting real RTL coverage by +20.2%-41.4% (+9.17 pp VCS Score), reaching 100% zero-shot CVA6 functional closure, and cutting accelerator cost by 4.1x-4.5x (9.0/10 AxCore defects). Differential triage exposes 20 new root causes (11 RTL bugs and live 0-day GEM-D8), 53 silent Gemmini escapes, and a formally checked 45 nm AxCore patch eliminating a -47.8 pp ImageNet-1K ResNet-18 collapse and 100% quantized-LLM NaN failure.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "AI accelerator",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "792e5b7b700809ba",
+      "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "url": "https://arxiv.org/abs/2612.04439v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-02T09:10:34+00:00",
+      "summary": "As linear computation in AI workloads becomes increasingly efficient, nonlinear operations such as activation, normalization, and Softmax are becoming a key bottleneck in resource-constrained edge systems. Yet existing approaches face an efficiency-programmability trade-off. We present EMLUT, a programmable accelerator that executes diverse nonlinear functions on shared hardware resources. EMLUT lowers simplified Exponential-Minus-Log (EML) graphs into micro-operations using base-2 logarithmic number system (LNS) arithmetic. LOG and EXP share a coefficient lookup table (LUT) and interpolator using search-free reverse addressing and residual correction, while hardware-aware static scheduling determines operation timing and data mapping at compile time. In an FPGA prototype of an EMLUT-integrated processor, EMLUT achieves 27.1-94.6x speedup over software execution on the RISC-V core across six nonlinear kernels. With the INT8 GEMM configuration unchanged, nonlinear offloading to EMLUT yields 6.80-8.54x end-to-end speedup for DeiT-Tiny inference. Under a common 14 nm, 100 MHz flow, EMLUT reduces energy per output by 90.5-93.3% relative to the lower-energy programmable peer for each evaluated kernel. On Qwen2.5-3B and GPT-2, EMLUT increases WikiText-2 perplexity by at most 0.678% over FP32.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "summary_zh": "As linear computation in AI workloads becomes increasingly efficient, nonlinear operations such as activation, normalization, and Softmax are becoming a key bottleneck in resource-constrained edge systems. Yet existing approaches face an efficiency-programmability trade-off. We present EMLUT, a programmable accelerator that executes diverse nonlinear functions on shared hardware resources. EMLUT lowers simplified Exponential-Minus-Log (EML) graphs into micro-operations using base-2 logarithmic number system (LNS) arithmetic. LOG and EXP share a coefficient lookup table (LUT) and interpolator using search-free reverse addressing and residual correction, while hardware-aware static scheduling determines operation timing and data mapping at compile time. In an FPGA prototype of an EMLUT-integrated processor, EMLUT achieves 27.1-94.6x speedup over software execution on the RISC-V core across six nonlinear kernels. With the INT8 GEMM configuration unchanged, nonlinear offloading to EMLUT yields 6.80-8.54x end-to-end speedup for DeiT-Tiny inference. Under a common 14 nm, 100 MHz flow, EMLUT reduces energy per output by 90.5-93.3% relative to the lower-energy programmable peer for each evaluated kernel. On Qwen2.5-3B and GPT-2, EMLUT increases WikiText-2 perplexity by at most 0.678% over FP32.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "d818dcfde1229051",
+      "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+      "url": "https://arxiv.org/abs/2612.03410v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-02T08:41:55+00:00",
+      "summary": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+      "summary_zh": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "f48c6549c4f61a07",
+      "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+      "url": "https://arxiv.org/abs/2612.01783v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-01T13:27:29+00:00",
+      "summary": "Automated RTL optimization is conventionally verified by logical equivalence. The optimized design must reproduce the reference's cycle-by-cycle I/O behavior, which fixes the schedule and the memory access pattern. We relax the verification contract to the task level, where the only requirement is correctness of the output data for given input data, leaving the cycle schedule, memory access order, and internal architecture free. On six benchmarks ranging from matrix multiplication to a RISC-V ALU, an LLM optimization agent improves the baseline RTL design under both formulations. As objectives we use cycle-aware cost metrics on a fixed workload: the area-runtime product and its energy-weighted extension. Equivalence-constrained optimization reduces the area-runtime product by up to 62%, while task-level freedom reaches up to 82%. However, the winning design may consume more energy than the baseline. On matrix multiplication, where this occurs, we show that energy-directed optimization yields leaner designs that use 28% less energy than the baseline at competitive area-runtime product. A further analysis on the matrix multiplication benchmark weights the cost by data-movement count and shows that an exponent on the movement term acts as a dial over the accelerator design space, steering the optimal architecture from a single multiplier through operand-reuse tiles to a fully buffered parallel array.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+      "summary_zh": "Automated RTL optimization is conventionally verified by logical equivalence. The optimized design must reproduce the reference's cycle-by-cycle I/O behavior, which fixes the schedule and the memory access pattern. We relax the verification contract to the task level, where the only requirement is correctness of the output data for given input data, leaving the cycle schedule, memory access order, and internal architecture free. On six benchmarks ranging from matrix multiplication to a RISC-V ALU, an LLM optimization agent improves the baseline RTL design under both formulations. As objectives we use cycle-aware cost metrics on a fixed workload: the area-runtime product and its energy-weighted extension. Equivalence-constrained optimization reduces the area-runtime product by up to 62%, while task-level freedom reaches up to 82%. However, the winning design may consume more energy than the baseline. On matrix multiplication, where this occurs, we show that energy-directed optimization yields leaner designs that use 28% less energy than the baseline at competitive area-runtime product. A further analysis on the matrix multiplication benchmark weights the cost by data-movement count and shows that an exponent on the movement term acts as a dial over the accelerator design space, steering the optimal architecture from a single multiplier through operand-reuse tiles to a fully buffered parallel array.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "875988a73a760dae",
+      "title": "A Programmable SoC for Heterogeneous Neural Acquisition",
+      "url": "https://arxiv.org/abs/2611.41651v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-30T17:11:08+00:00",
+      "summary": "Neural interfaces are used across a wide range of applications, each with different requirements for signal bandwidth, information content, processing, and communication. However, implantable electronics are severely constrained in power and area, making a one-size-fits-all acquisition approach inefficient when only reduced-bandwidth signals, features, or sparse events are needed. This work explores heterogeneous acquisition with a shared programmable infrastructure. HEEPokranios, a 65-nm system-on-chip (SoC), integrates delta-sigma, voltage-controlled oscillator, and level-crossing acquisition paths with analog band-power extraction and a common 32-bit RISC-V back-end. Dedicated processing, event handling, DMA-based data movement, buffering, and wired or wireless communication support different neural-data representations. The shared acquisition funnel occupies 2,282 $μ$m$^2$ (0.08% of the active core) and consumes 0.18 $μ$W at 1 MHz. Representative end-to-end paths are simulated using artifact-laden non-human primate microwire neural recordings. Example configurations include a 5-channel wired mode producing 641 kbps at 29 $μ$W/ch, a 5-channel wireless mode producing 33.8 kbps at 27 $μ$W/ch, and a 2-channel local-processing mode operating at 73 $μ$W/ch without continuous off-chip transmission. Simulation results illustrate the value of integrating heterogeneous acquisition strategies within a shared programmable system to address diverse neural-interface requirements.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "A Programmable SoC for Heterogeneous Neural Acquisition",
+      "summary_zh": "Neural interfaces are used across a wide range of applications, each with different requirements for signal bandwidth, information content, processing, and communication. However, implantable electronics are severely constrained in power and area, making a one-size-fits-all acquisition approach inefficient when only reduced-bandwidth signals, features, or sparse events are needed. This work explores heterogeneous acquisition with a shared programmable infrastructure. HEEPokranios, a 65-nm system-on-chip (SoC), integrates delta-sigma, voltage-controlled oscillator, and level-crossing acquisition paths with analog band-power extraction and a common 32-bit RISC-V back-end. Dedicated processing, event handling, DMA-based data movement, buffering, and wired or wireless communication support different neural-data representations. The shared acquisition funnel occupies 2,282 $μ$m$^2$ (0.08% of the active core) and consumes 0.18 $μ$W at 1 MHz. Representative end-to-end paths are simulated using artifact-laden non-human primate microwire neural recordings. Example configurations include a 5-channel wired mode producing 641 kbps at 29 $μ$W/ch, a 5-channel wireless mode producing 33.8 kbps at 27 $μ$W/ch, and a 2-channel local-processing mode operating at 73 $μ$W/ch without continuous off-chip transmission. Simulation results illustrate the value of integrating heterogeneous acquisition strategies within a shared programmable system to address diverse neural-interface requirements.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "a808a7b7c387a73f",
+      "title": "Rogue: A Streaming CGRA With Versatile ISA for Integer Approximation of Activation Functions",
+      "url": "https://arxiv.org/abs/2611.40809v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-30T09:50:52+00:00",
+      "summary": "The growing deployment of Transformer models on edge platforms has exposed non-linear activation functions as a critical performance and energy bottleneck. Although integer approximation strategies have emerged to reduce reliance on floating-point computation, existing accelerators target fixed activations or single approximation families, sacrificing the flexibility these evolving strategies demand. We propose Rogue, a streaming DMA-coupled CGRA implementing a dedicated ISA that captures recurring computational patterns across integer approximation families. Tight integration with the system DMA enables efficient streaming computation without additional pressure on the system bus, and the generality of the ISA extends naturally to linear kernels, letting Rogue serve both workload classes on a unified fabric. Several implementations spanning different area-performance trade-offs are evaluated on kernels covering polynomial, base-substitution and piecewise strategies. Integrated in an open-source microcontroller, Rogue delivers up to 137x speedup and 52x energy savings over a throughput-optimized RISC-V CPU baseline, and, at iso-technology, is over 2x smaller and up to 5x more area efficient than the closest state-of-the-art CGRA while covering a broader range of approximation families.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Rogue: A Streaming CGRA With Versatile ISA for Integer Approximation of Activation Functions",
+      "summary_zh": "The growing deployment of Transformer models on edge platforms has exposed non-linear activation functions as a critical performance and energy bottleneck. Although integer approximation strategies have emerged to reduce reliance on floating-point computation, existing accelerators target fixed activations or single approximation families, sacrificing the flexibility these evolving strategies demand. We propose Rogue, a streaming DMA-coupled CGRA implementing a dedicated ISA that captures recurring computational patterns across integer approximation families. Tight integration with the system DMA enables efficient streaming computation without additional pressure on the system bus, and the generality of the ISA extends naturally to linear kernels, letting Rogue serve both workload classes on a unified fabric. Several implementations spanning different area-performance trade-offs are evaluated on kernels covering polynomial, base-substitution and piecewise strategies. Integrated in an open-source microcontroller, Rogue delivers up to 137x speedup and 52x energy savings over a throughput-optimized RISC-V CPU baseline, and, at iso-technology, is over 2x smaller and up to 5x more area efficient than the closest state-of-the-art CGRA while covering a broader range of approximation families.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "a96583256125baff",
+      "title": "CAMPA: A Cross-Algorithm Multithreaded PQC Accelerator with Dynamic Scheduling",
+      "url": "https://arxiv.org/abs/2611.40374v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-30T03:58:24+00:00",
+      "summary": "Multi-scheme post-quantum cryptography (PQC) accelerators share operators to reduce hardware cost, but data dependencies and changing resource demands within each task leave shared hardware idle. We present \\campa, a \\riscv PQC coprocessor supporting \\mlkem, \\mldsa, and \\slhdsa-SHAKE. To the best of our knowledge, \\campa is the first PQC coprocessor for \\riscv CPUs to support hardware dynamic scheduling across independent cryptographic requests. The hardware scheduler pools ready operations across independent tasks according to runtime data and resource availability, filling idle execution windows. Coordinated RAM version management and context retention protect data and state during this interleaving, enabling computation and data movement to overlap across tasks on shared datapaths and storage. Architectural simulation of 128-request batches across 18 \\mlkem/\\mldsa workloads shows that the Main and Performance configurations achieve geometric-mean throughput ratios of $1.21\\times$ and $1.59\\times$, respectively, relative to serial execution of the same task sets. In Main, mean polynomial-unit execution activity is 77.5\\% for single requests and 93.3\\% for these batches. Synthesized in SMIC 28~nm under an 800~MHz clock constraint, the Main configuration occupies 0.390~mm$^2$, including on-chip memory.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "CAMPA: A Cross-Algorithm Multithreaded PQC Accelerator with Dynamic Scheduling",
+      "summary_zh": "Multi-scheme post-quantum cryptography (PQC) accelerators share operators to reduce hardware cost, but data dependencies and changing resource demands within each task leave shared hardware idle. We present \\campa, a \\riscv PQC coprocessor supporting \\mlkem, \\mldsa, and \\slhdsa-SHAKE. To the best of our knowledge, \\campa is the first PQC coprocessor for \\riscv CPUs to support hardware dynamic scheduling across independent cryptographic requests. The hardware scheduler pools ready operations across independent tasks according to runtime data and resource availability, filling idle execution windows. Coordinated RAM version management and context retention protect data and state during this interleaving, enabling computation and data movement to overlap across tasks on shared datapaths and storage. Architectural simulation of 128-request batches across 18 \\mlkem/\\mldsa workloads shows that the Main and Performance configurations achieve geometric-mean throughput ratios of $1.21\\times$ and $1.59\\times$, respectively, relative to serial execution of the same task sets. In Main, mean polynomial-unit execution activity is 77.5\\% for single requests and 93.3\\% for these batches. Synthesized in SMIC 28~nm under an 800~MHz clock constraint, the Main configuration occupies 0.390~mm$^2$, including on-chip memory.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "677d1470b6bb4546",
+      "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-27T03:52:26+00:00",
+      "summary": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces. On tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves the functional equivalence of silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, as well as the PicoRV32 core against the official RISC-V Sail spec, finding a real RISC-V spec bug (in the FENCE instruction) in PicoRV32.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "summary_zh": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces. On tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves the functional equivalence of silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, as well as the PicoRV32 core against the official RISC-V Sail spec, finding a real RISC-V spec bug (in the FENCE instruction) in PicoRV32.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "f4b01428dcd3d2bc",
+      "title": "SURE-VM: Secure Over-the-Air Continuous Deployment of Tiny Wasm Virtual Machines Embedded in Rust on Microcontrollers",
+      "url": "https://arxiv.org/abs/2611.35772v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-26T08:45:06+00:00",
+      "summary": "With the emergence of smaller runtimes, WebAssembly virtual machines (Wasm VMs) have become an option for embedded software deployed on microcontroller-based hardware. In this paper, we design SURE-VM, a secure continuous deployment (CD) framework for Wasm virtual machines hosted on an embedded Rust software platform (Ariel OS) applicable on heterogeneous microcontrollers. While prior work offered only communication channel security as guarantee for integrity and authenticity of the VM updates, SURE-VM adds on top object security and mechanisms mitigating rollback and mismatch attacks, following the SUIT standard architecture for IoT software update security. SURE-VM also adds a priviledge-based mechanism to enable varying VM access rights to different subsets of systems calls available on the device. We implemented SURE-VM and published the source code, based on which we carried out experiments on popular boards using different 32-bit microcontrollers (ARM Cortex-M, Xtensa, RISC-V). Our results show that compared to prior work, SURE-VM provides its additional security guarantees with 5% on-board RAM overhead and negligible network load overhead. All in all, SURE-VM thus provides an interesting framework advancing state of the art in this domain.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "SURE-VM: Secure Over-the-Air Continuous Deployment of Tiny Wasm Virtual Machines Embedded in Rust on Microcontrollers",
+      "summary_zh": "With the emergence of smaller runtimes, WebAssembly virtual machines (Wasm VMs) have become an option for embedded software deployed on microcontroller-based hardware. In this paper, we design SURE-VM, a secure continuous deployment (CD) framework for Wasm virtual machines hosted on an embedded Rust software platform (Ariel OS) applicable on heterogeneous microcontrollers. While prior work offered only communication channel security as guarantee for integrity and authenticity of the VM updates, SURE-VM adds on top object security and mechanisms mitigating rollback and mismatch attacks, following the SUIT standard architecture for IoT software update security. SURE-VM also adds a priviledge-based mechanism to enable varying VM access rights to different subsets of systems calls available on the device. We implemented SURE-VM and published the source code, based on which we carried out experiments on popular boards using different 32-bit microcontrollers (ARM Cortex-M, Xtensa, RISC-V). Our results show that compared to prior work, SURE-VM provides its additional security guarantees with 5% on-board RAM overhead and negligible network load overhead. All in all, SURE-VM thus provides an interesting framework advancing state of the art in this domain.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "139167f33d446bac",
+      "title": "Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing",
+      "url": "https://arxiv.org/abs/2611.29260v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-22T05:58:34+00:00",
+      "summary": "Zero-knowledge virtual machines (zkVMs) prove correct execution of programs and underpin systems securing billions of dollars in digital assets. Their security depends on alignment between the instruction set architecture (ISA) that programs target, such as RISC-V, and the constraint system, polynomial equations that check the prover's record of every intermediate value (the witness). Mismatches, or semantic gaps, come in two kinds: underconstraint bugs let a malicious prover forge a proof of an execution the ISA forbids (a soundness violation), and divergence bugs make the zkVM itself deviate from the ISA or crash, so an honest prover cannot prove a legitimate execution (a completeness violation). Both cluster at corner cases such as division by zero that conventional fuzzing almost never reaches, and underconstraint bugs leave program output unchanged. Our key insight is that these corner cases correspond to constraint obligations derived from the ISA specification and the proof system's algebraic structure. We build Beak, a reinforcement-learning fuzzer in which obligations replace three random decisions: they supply inputs that trigger each obligation, reward executions that trigger new combinations of obligations, and direct witness tampering to the step where an obligation is triggered. Beak flags divergence bugs by comparing registers against a reference RISC-V emulator, and underconstraint bugs by checking whether the constraints accept a tampered witness. On six leading production RISC-V zkVMs, Beak detects 25 of 37 known bugs (67.6%) versus 5 (13.5%) for the prior state of the art, and discovers 14 previously unknown bugs, all responsibly disclosed and patched.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "面向约束义务的语义模糊测试揭示zkVM语义缺口",
+      "summary_zh": "研究提出面向约束义务的语义模糊测试，发现zkVM的ISA与约束系统可能不匹配。欠约束漏洞可让恶意证明者伪造被禁止执行的证明，执行分歧则可能使zkVM偏离ISA或崩溃，阻碍诚实证明者完成合法执行。",
+      "why_it_matters_zh": "RISC-V zkVM的语义一致性关系数字资产安全，除零等边界场景可能隐藏严重证明漏洞。",
+      "tags_zh": [
+        "零知识虚拟机",
+        "zkVM",
+        "RISC-V",
+        "语义模糊测试",
+        "形式化验证"
+      ]
+    },
+    {
+      "id": "ccd3d9bd65d95890",
+      "title": "SafeJIT: A Speculating JIT Engine Verified Down to the Machine Code",
+      "url": "https://arxiv.org/abs/2611.28436v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-21T00:17:56+00:00",
+      "summary": "JIT compilers are among the most attacked components of modern software. They compile attacker-chosen programs, speculate on attacker-influenced type feedback, and run the result at full native privilege. A single wrongly eliminated guard or a missing deoptimization becomes memory corruption. We present SafeJIT, a small JavaScript engine with a speculating baseline JIT, together with a machine-checked proof in Lean 4 that its statically linked RISC-V and x86-64 executables never crash, on any input, in a model of a Linux user process. The theorem is about the shipped binaries, executed instruction by instruction on Sail ISA models (for RISC-V, the official one), and it covers everything in them: the parser and bytecode compiler, the interpreter and its type-feedback recording, the JIT compiler, all machine code the JIT can generate for any program and any feedback (type guards, guard elimination, loop type facts, register allocation with deoptimization metadata, inline caches, deoptimization and on-stack replacement), a mark-sweep garbage collector, the runtime, and a freestanding libc. The C compiler, assembler and linker are not trusted, and neither is floating-point arithmetic. The proof uses separation logic (iris-lean) over a model of a Linux user process whose stuck states are exactly the ways a process can crash, including fetching code that has not been made executable or whose instruction cache has not been flushed.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "SafeJIT：验证至机器码层面的推测式JIT引擎",
+      "summary_zh": "SafeJIT是带推测式基线JIT的小型JavaScript引擎。研究利用Lean 4完成机器检验证明，基于Sail ISA模型逐指令验证静态链接的RISC-V和x86-64可执行文件在Linux用户进程模型中不会崩溃。",
+      "why_it_matters_zh": "该证明直接覆盖最终二进制文件及JIT生成代码，为高权限原生代码的安全性提供更强保证。",
+      "tags_zh": [
+        "SafeJIT",
+        "JIT",
+        "JavaScript",
+        "RISC-V",
+        "Lean 4",
+        "形式化验证"
+      ]
+    },
+    {
+      "id": "c43846dcc4f4d1a6",
+      "title": "Stratum: A Hardware-Software Co-Design Framework for SNN Inference on RISC-V",
+      "url": "https://arxiv.org/abs/2611.27277v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-11-20T08:17:04+00:00",
+      "summary": "Efficient spiking neural network (SNN) inference on RISC-V processors requires tracing implementation costs back to the compiler and hardware decisions that produce them. Training environments, compilers, and cycle-level simulators, however, typically operate as distinct tools, making this attribution difficult. This paper presents Stratum, a framework that integrates an snnTorch-trained SNN, an MLIR-based compiler stack, and a cycle-level gem5-based RISC-V model into a unified workflow. Stratum exposes two optimization levers, software decisions in the generated code and hardware configuration choices in the simulated core, and uses stage-level cycle measurements to identify performance bottlenecks. We demonstrate Stratum on a two-layer N-MNIST network with three controlled comparisons: (i)~dense vs.\\ spike-gated lowering of \\texttt{snn.linear}, (ii)~output-outer vs.\\ spike-major weight layout with spike-gating enabled in both binaries, and (iii)~L2 cache capacity with both layouts. Our spike-gated lowering reduces simulated inference time by $64\\times$ (453.2\\,ms to 7.04\\,ms), and our spike-major layout cuts it by a further 37.2\\% (to 4.42\\,ms) at 4\\,MiB L2, with the predicted class unchanged. The layout speedup grows from $1.59\\times$ to $1.88\\times$ when L2 shrinks to 1\\,MiB. These results show that Stratum enables rapid early evaluation of design choices at both the software level (compiler stack) and the hardware level (cycle-level gem5 simulation).",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Stratum: A Hardware-Software Co-Design Framework for SNN Inference on RISC-V",
+      "summary_zh": "Efficient spiking neural network (SNN) inference on RISC-V processors requires tracing implementation costs back to the compiler and hardware decisions that produce them. Training environments, compilers, and cycle-level simulators, however, typically operate as distinct tools, making this attribution difficult. This paper presents Stratum, a framework that integrates an snnTorch-trained SNN, an MLIR-based compiler stack, and a cycle-level gem5-based RISC-V model into a unified workflow. Stratum exposes two optimization levers, software decisions in the generated code and hardware configuration choices in the simulated core, and uses stage-level cycle measurements to identify performance bottlenecks. We demonstrate Stratum on a two-layer N-MNIST network with three controlled comparisons: (i)~dense vs.\\ spike-gated lowering of \\texttt{snn.linear}, (ii)~output-outer vs.\\ spike-major weight layout with spike-gating enabled in both binaries, and (iii)~L2 cache capacity with both layouts. Our spike-gated lowering reduces simulated inference time by $64\\times$ (453.2\\,ms to 7.04\\,ms), and our spike-major layout cuts it by a further 37.2\\% (to 4.42\\,ms) at 4\\,MiB L2, with the predicted class unchanged. The layout speedup grows from $1.59\\times$ to $1.88\\times$ when L2 shrinks to 1\\,MiB. These results show that Stratum enables rapid early evaluation of design choices at both the software level (compiler stack) and the hardware level (cycle-level gem5 simulation).",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "01d49d7906e862cf",
+      "title": "And the 2026 RISC-V Advocate of the Year Is…",
+      "url": "https://riscv.org/blog/2026-advocate-year/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-26T07:58:18+00:00",
+      "summary": "The post And the 2026 RISC-V Advocate of the Year Is… appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "And the 2026 RISC-V Advocate of the Year Is…",
+      "summary_zh": "The post And the 2026 RISC-V Advocate of the Year Is… appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "fbec47e859c0fb31",
+      "title": "V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+      "url": "https://riscv.org/blog/v-questions-with-infineon-thomas-schneid/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-19T12:53:36+00:00",
+      "summary": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post <span class=\"vq-prefix\">V Questions with… </span>Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+      "summary_zh": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post <span class=\"vq-prefix\">V Questions with… </span>Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "2fa0a34edfefd951",
+      "title": "V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26",
+      "url": "https://riscv.org/blog/v-questions-with-doug-norton-nick-brown/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-17T11:40:16+00:00",
+      "summary": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post <span class=\"vq-prefix\">V Questions with… </span>InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26",
+      "summary_zh": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post <span class=\"vq-prefix\">V Questions with… </span>InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "94bd516d69376ba8",
+      "title": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+      "url": "https://riscv.org/blog/socmake-modular-risc-v-socs-for-radiation-harsh-and-safety-critical-environments/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-20T09:46:58+00:00",
+      "summary": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+      "summary_zh": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "554b83767f7d4c42",
+      "title": "V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone",
+      "url": "https://riscv.org/blog/v-questions-with-damo-academy-jianyi-meng/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-15T19:45:33+00:00",
+      "summary": "Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post <span class=\"vq-prefix\">V Questions with… </span>DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone",
+      "summary_zh": "Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post <span class=\"vq-prefix\">V Questions with… </span>DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ebc8730c32372930",
+      "title": "My RISC-V Mentorship: The Problems Nobody Assigned Me",
+      "url": "https://riscv.org/blog/my-risc-v-mentorship-the-problems-nobody-assigned-me/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-13T18:43:55+00:00",
+      "summary": "The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "My RISC-V Mentorship: The Problems Nobody Assigned Me",
+      "summary_zh": "The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "e2017a8f5d0a71fc",
+      "title": "5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back",
+      "url": "https://riscv.org/blog/codethink-automakers-software/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-07T14:21:32+00:00",
+      "summary": "Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back",
+      "summary_zh": "Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "bfe754d7905a5acb",
+      "title": "Community Motion: What Are RISC-V Advocates Doing?",
+      "url": "https://riscv.org/blog/community-motion-what-are-risc-v-advocates-doing/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-09-28T11:12:05+00:00",
+      "summary": "The post Community Motion: What Are RISC-V Advocates Doing? appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "Community Motion: What Are RISC-V Advocates Doing?",
+      "summary_zh": "The post Community Motion: What Are RISC-V Advocates Doing? appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "3f016658f04ae672",
+      "title": "V Questions with… Maven Silicon’s P R ‘Siva’ Sivakumar",
+      "url": "https://riscv.org/blog/v-questions-with-maven-siva/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-09-24T10:44:30+00:00",
+      "summary": "Maven Silicon CEO P R Sivakumar on using RISC-V to bridge the skills gap, building a stronger engineering community and preparing new talent for an AI-driven semiconductor industry. The post <span class=\"vq-prefix\">V Questions with… </span>Maven Silicon’s P R ‘Siva’ Sivakumar appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… Maven Silicon’s P R ‘Siva’ Sivakumar",
+      "summary_zh": "Maven Silicon CEO P R Sivakumar on using RISC-V to bridge the skills gap, building a stronger engineering community and preparing new talent for an AI-driven semiconductor industry. The post <span class=\"vq-prefix\">V Questions with… </span>Maven Silicon’s P R ‘Siva’ Sivakumar appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ae9fcaed40f81264",
+      "title": "Monte Cimone v3: Where RISC-V Stands in High-Performance Computing",
+      "url": "https://riscv.org/blog/monte-cimone-v3-where-risc-v-stands-in-high-performance-computing/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-09-23T18:21:41+00:00",
+      "summary": "The post Monte Cimone v3: Where RISC-V Stands in High-Performance Computing appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "Monte Cimone v3: Where RISC-V Stands in High-Performance Computing",
+      "summary_zh": "The post Monte Cimone v3: Where RISC-V Stands in High-Performance Computing appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ec1f0c43d5c87d77",
+      "title": "PradeepSelvi/ferris-v updated on GitHub",
+      "url": "https://github.com/PradeepSelvi/ferris-v",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-06T07:02:25+00:00",
+      "summary": "A minimal, zero-dependency RV32IMA RISC-V CPU emulator written from scratch in Rust that boots a real Linux kernel. Stars: 2.",
+      "tags": [
+        "Linux kernel",
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.24,
+      "title_zh": "PradeepSelvi/ferris-v updated on GitHub",
+      "summary_zh": "A minimal, zero-dependency RV32IMA RISC-V CPU emulator written from scratch in Rust that boots a real Linux kernel. Stars: 2.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "59d4d99ef6355d20",
+      "title": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
+      "url": "https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-12-06T03:02:15+00:00",
+      "summary": "Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module supports the Raspberry Pi Compute Module 5 IO board and other CM5 carrier boards, and targets embedded vision, robotics, and edge AI applications. The module also integrates a Gigabit Ethernet PHY, WiFi 6 and Bluetooth 5.4 wireless connectivity, and an audio codec, while HDMI 2.0, DisplayPort 1.4, MIPI DSI and CSI, USB 3.1 Gen 2, PCIe Gen 3, UFS 3.0 storage, and various low-speed peripherals are accessible through three 100-pin board-to-board connectors. Radxa CM-A7 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Coprocessor – Single-core RISC-V E902 real-time core @ up to 200 [...] The post Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.22,
+      "title_zh": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
+      "summary_zh": "Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module supports the Raspberry Pi Compute Module 5 IO board and other CM5 carrier boards, and targets embedded vision, robotics, and edge AI applications. The module also integrates a Gigabit Ethernet PHY, WiFi 6 and Bluetooth 5.4 wireless connectivity, and an audio codec, while HDMI 2.0, DisplayPort 1.4, MIPI DSI and CSI, USB 3.1 Gen 2, PCIe Gen 3, UFS 3.0 storage, and various low-speed peripherals are accessible through three 100-pin board-to-board connectors. Radxa CM-A7 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Coprocessor – Single-core RISC-V E902 real-time core @ up to 200 [...] The post Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "5484185eb4eb6b6d",
+      "title": "M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
+      "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-12-04T17:01:13+00:00",
+      "summary": "M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module. The controller also includes two MEMS microphones with acoustic echo cancellation (AEC) support, a 1W speaker, a 6-axis IMU, an RTC, IR transmission and reception, and a microSD card slot. Expansion interfaces include three USB ports, a 30-pin M5-Bus connector, a Grove port, a two-lane MIPI CSI camera interface, and a connector for PoE expansion, making it suitable for smart home control panels, voice interaction terminals, and industrial HMI applications. M5Stack CoreP4X specifications: Core module – Stamp-P4X SoC – Espressif Systems ESP32-P4NRW32X CPU Dual-core 32-bit RISC-V high-performance processor @ 400 MHz Single-core RISC-V low-power processor @ 40 MHz GPU – 2D Pixel Processing Accelerator (PPA) VPU – H.264 and [...] The post M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6 appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.22,
+      "title_zh": "M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
+      "summary_zh": "M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module. The controller also includes two MEMS microphones with acoustic echo cancellation (AEC) support, a 1W speaker, a 6-axis IMU, an RTC, IR transmission and reception, and a microSD card slot. Expansion interfaces include three USB ports, a 30-pin M5-Bus connector, a Grove port, a two-lane MIPI CSI camera interface, and a connector for PoE expansion, making it suitable for smart home control panels, voice interaction terminals, and industrial HMI applications. M5Stack CoreP4X specifications: Core module – Stamp-P4X SoC – Espressif Systems ESP32-P4NRW32X CPU Dual-core 32-bit RISC-V high-performance processor @ 400 MHz Single-core RISC-V low-power processor @ 40 MHz GPU – 2D Pixel Processing Accelerator (PPA) VPU – H.264 and [...] The post M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6 appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "b10ee4e3ce6187a0",
+      "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
+      "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-12-04T11:00:32+00:00",
+      "summary": "Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU. The company says the V883 can be integrated into solutions connecting to up to sixteen HD cameras and two HD displays. Target applications include handheld cameras, dash cams, AI livestreaming cameras, multi-channel edge detection devices, and machine control. Allwinner V883 specifications: CPU – Quad-Core RISC-V XuanTie C907, up to 1.8GHz MCU – RISC-V XuanTie E907, up to 600MHz VPU Video Encoder – H.265 4K @ 75fps; H.264 4K @ 40fps; JPEG 4K @ 60fps Video Decoder – H.265 4K @ 60fps; H.264 4K @ 30fps; JPEG 4K @ 30fps ISP 4K @ 30fps AI-ISP Multi-spectral fusion EIS – 1x 4K @ 60fps or 2x 4K @ 30fps PDAF (phase-detect autofocus) up [...] The post Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.22,
+      "title_zh": "Allwinner V883：五核RISC-V工业视觉SoC配备4 TOPS NPU",
+      "summary_zh": "Allwinner V883采用四颗1.8GHz 64位RISC-V应用核及一颗600MHz MCU核，支持4K编解码，并集成4 TOPS NPU，可连接最多16路HD摄像头和两路HD显示器。",
+      "why_it_matters_zh": "面向工业4K AI视觉，其多核RISC-V架构、NPU与多摄像头接入能力适合边缘智能设备。",
+      "tags_zh": [
+        "Allwinner V883",
+        "RISC-V",
+        "SoC",
+        "NPU",
+        "4K视频",
+        "工业视觉",
+        "边缘AI"
+      ]
+    },
+    {
+      "id": "eaa621688c723177",
+      "title": "Cogless – An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
+      "url": "https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-12-04T04:31:12+00:00",
+      "summary": "Cogless is an open-source hardware brushless ESC (Electronic Speed Controller) built around the WCH CH32M007 RISC-V motor control MCU, which integrates a three-phase 48 V gate pre-driver, a current amplifier, and comparators wired to the PWM timer’s break input, so everything is controlled through one chip. The board also features six MOSFETs and a few passives on a 45 x 40 mm, 4-layer board that can be powered by a 2S to 4S LiPo battery. It was designed to offer an open-source alternative to closed firmware and mostly undocumented hobby ESCs. Cogless specifications: MCU – WCH CH32M007G8R6 (note: the WCH website would only load after I enabled the VPN (US) feature in Firefox) CPU – QingKe RISC-V core at 48 MHz Memory – 8KB SRAM Storage – 65 KB flash Package – QSOP28 Power stage – 6x Alpha & Omega Semiconductor AOD514 MOSFETs (30 V, 46 A, 5.9 mOhm) Current [...] The post Cogless – An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.22,
+      "title_zh": "Cogless：基于WCH CH32M007的开源无刷ESC",
+      "summary_zh": "Cogless是围绕WCH CH32M007 RISC-V电机控制MCU设计的开源无刷ESC，集成三相48V栅极预驱动器、电流放大器和比较器，板载六颗MOSFET，支持2S至4S LiPo电池。",
+      "why_it_matters_zh": "单芯片整合PWM断路控制与功率级，为爱好者和开源硬件用户提供闭源、文档不足ESC的替代方案。",
+      "tags_zh": [
+        "Cogless",
+        "WCH CH32M007",
+        "RISC-V",
+        "无刷ESC",
+        "开源硬件",
+        "电机控制",
+        "MOSFET"
+      ]
+    },
+    {
+      "id": "811a837f81415118",
+      "title": "ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC",
+      "url": "https://www.cnx-software.com/2026/11/27/shimetapi-pico-g1-a-compact-ai-vision-linux-sbc-powered-by-goke-gk7206-4k-camera-soc/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-11-27T10:37:36+00:00",
+      "summary": "ShiMetaPi Pico-G1 is a compact development board with Ethernet and MIPI CSI connectors designed for AI Vision applications and powered by a GOKE GK7206 dual-core Cortex-A7 SoC with 128MB or 256MB on-chip DDR3L memory. The board also features a 16MB SPI flash and a microSD card for storage, a USB Type-C port for power and OS flashing, an RTC battery connector, and two 20-pin GPIO headers for expansion with I2C, UART, PWM, SPI, and so on. ShiMetaPi Pico-G1 specifications: SoC – GOKE GK7206 CPU Dual-core Cortex-A7 processor clocked up to 1.0 GHz RISC-V coprocessor up to 400 MHz GPU – N/A VPU – H.265 / H.264 hardware encoder ISP – 2F-WDR, AI NR, 3DNR, LDC; input up to 3840 x 2160 @ 20 fps NPU – 1.0 TOPS On-chip Memory – 128MB DDR3L (GK7206V11A) or 256MB DDR3L (GK7206V12A) Storage 16 MB NOR flash MicroSD card slot Camera Interface – 4-lane [...] The post ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.22,
+      "title_zh": "ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC",
+      "summary_zh": "ShiMetaPi Pico-G1 is a compact development board with Ethernet and MIPI CSI connectors designed for AI Vision applications and powered by a GOKE GK7206 dual-core Cortex-A7 SoC with 128MB or 256MB on-chip DDR3L memory. The board also features a 16MB SPI flash and a microSD card for storage, a USB Type-C port for power and OS flashing, an RTC battery connector, and two 20-pin GPIO headers for expansion with I2C, UART, PWM, SPI, and so on. ShiMetaPi Pico-G1 specifications: SoC – GOKE GK7206 CPU Dual-core Cortex-A7 processor clocked up to 1.0 GHz RISC-V coprocessor up to 400 MHz GPU – N/A VPU – H.265 / H.264 hardware encoder ISP – 2F-WDR, AI NR, 3DNR, LDC; input up to 3840 x 2160 @ 20 fps NPU – 1.0 TOPS On-chip Memory – 128MB DDR3L (GK7206V11A) or 256MB DDR3L (GK7206V12A) Storage 16 MB NOR flash MicroSD card slot Camera Interface – 4-lane [...] The post ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ab888cdfd9ba3c45",
+      "title": "shaikvafeezah-28/AI-Assisted-RISC-V-CPU-Dashboard updated on GitHub",
+      "url": "https://github.com/shaikvafeezah-28/AI-Assisted-RISC-V-CPU-Dashboard",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-06T06:55:01+00:00",
+      "summary": "AI-Assisted RISC-V CPU implementation using SystemVerilog, Python and Flask dashboard. Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "shaikvafeezah-28/AI-Assisted-RISC-V-CPU-Dashboard updated on GitHub",
+      "summary_zh": "AI-Assisted RISC-V CPU implementation using SystemVerilog, Python and Flask dashboard. Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "4fcc38581be9855d",
+      "title": "HuyNH112/KLTN updated on GitHub",
+      "url": "https://github.com/HuyNH112/KLTN",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-06T06:33:39+00:00",
+      "summary": "DESIGN AND INTEGRATION OF L1 CACHE FOR RISC-V CV32E40P PROCESSOR Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "HuyNH112/KLTN updated on GitHub",
+      "summary_zh": "DESIGN AND INTEGRATION OF L1 CACHE FOR RISC-V CV32E40P PROCESSOR Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "d59fceec54ff9ec0",
+      "title": "KarpelesLab/rsemu updated on GitHub",
+      "url": "https://github.com/KarpelesLab/rsemu",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-28T02:42:52+00:00",
+      "summary": "A multiplatform emulator in pure Rust, built bottom-up on a generic framework: x86, ARM, RISC-V, m68k and 8/16-bit machines described by config files, with a JIT, snapshots and a gdb stub. Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "KarpelesLab/rsemu updated on GitHub",
+      "summary_zh": "A multiplatform emulator in pure Rust, built bottom-up on a generic framework: x86, ARM, RISC-V, m68k and 8/16-bit machines described by config files, with a JIT, snapshots and a gdb stub. Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "5e92775bc793d53b",
+      "title": "userland-run/nano updated on GitHub",
+      "url": "https://github.com/userland-run/nano",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-26T06:05:37+00:00",
+      "summary": "nano — Run real Node.js and other statically linked Linux binaries directly in the browser via a tiny RISC-V user-mode Linux interpreter compiled to WebAssembly. No containers. No servers. Pure client-side execution. Stars: 92.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "userland-run/nano updated on GitHub",
+      "summary_zh": "nano — Run real Node.js and other statically linked Linux binaries directly in the browser via a tiny RISC-V user-mode Linux interpreter compiled to WebAssembly. No containers. No servers. Pure client-side execution. Stars: 92.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "35de7aee986a4d73",
+      "title": "openjdk/riscv-port updated on GitHub",
+      "url": "https://github.com/openjdk/riscv-port",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-19T18:22:50+00:00",
+      "summary": "https://openjdk.org/projects/riscv-port Stars: 67.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "openjdk/riscv-port updated on GitHub",
+      "summary_zh": "https://openjdk.org/projects/riscv-port Stars: 67.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "83c34bb5aeadb4e5",
+      "title": "mrakibrayhan/pq-uarch updated on GitHub",
+      "url": "https://github.com/mrakibrayhan/pq-uarch",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-18T12:19:08+00:00",
+      "summary": "PQ-uArch: cycle-level RV32IM simulator and study of FIPS 203/204 (ML-KEM, ML-DSA) on embedded in-order RISC-V pipelines: microarchitecture design-space exploration, PQC ISA extensions with synthesized area, and microarchitecture-dependent timing leakage (TVLA). Timing model validated cycle-exactly against RTL. Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "mrakibrayhan/pq-uarch updated on GitHub",
+      "summary_zh": "PQ-uArch: cycle-level RV32IM simulator and study of FIPS 203/204 (ML-KEM, ML-DSA) on embedded in-order RISC-V pipelines: microarchitecture design-space exploration, PQC ISA extensions with synthesized area, and microarchitecture-dependent timing leakage (TVLA). Timing model validated cycle-exactly against RTL. Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "108e87e18970e0a7",
+      "title": "kottlerg/seraph updated on GitHub",
+      "url": "https://github.com/kottlerg/seraph",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-12T16:11:08+00:00",
+      "summary": "Rust microkernel OS targeting x86‑64 and RISC-V Stars: 3.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "kottlerg/seraph updated on GitHub",
+      "summary_zh": "Rust microkernel OS targeting x86‑64 and RISC-V Stars: 3.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ffe41cd24d5d12cd",
+      "title": "wangjeffrey42/riscv-single-cycle-cpu updated on GitHub",
+      "url": "https://github.com/wangjeffrey42/riscv-single-cycle-cpu",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-09T04:41:30+00:00",
+      "summary": "Stars: 0.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "wangjeffrey42/riscv-single-cycle-cpu updated on GitHub",
+      "summary_zh": "Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "09a571d8682bb205",
+      "title": "softwarecorporation/space updated on GitHub",
+      "url": "https://github.com/softwarecorporation/space",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-05T14:49:32+00:00",
+      "summary": "Component-based OS built from the compiler up. .in → Inauguration → SCI → Space → Nanokernel. Five-layer architecture where the compiler defines authority, objects, scheduling, and policy — not just machine code. AArch64, ARM, RISC-V targets. No POSIX. Capability-native. Stars: 3.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "softwarecorporation/space updated on GitHub",
+      "summary_zh": "Component-based OS built from the compiler up. .in → Inauguration → SCI → Space → Nanokernel. Five-layer architecture where the compiler defines authority, objects, scheduling, and policy — not just machine code. AArch64, ARM, RISC-V targets. No POSIX. Capability-native. Stars: 3.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "dd91e0c931b2a9a2",
+      "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+      "url": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-04T19:03:06+00:00",
+      "summary": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+      "summary_zh": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "5210e73b80829469",
+      "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+      "url": "https://www.phoronix.com/news/Bald-Linker",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-04T16:09:00+00:00",
+      "summary": "In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being \"the world's fastest linker\" and that is Bald...",
+      "tags": [
+        "LLVM"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+      "summary_zh": "In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being \"the world's fastest linker\" and that is Bald...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "LLVM"
+      ]
+    },
+    {
+      "id": "8a86a8773adcba26",
+      "title": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+      "url": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-04T14:49:01+00:00",
+      "summary": "AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+      "summary_zh": "AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "2094a65dd4ad9a6b",
+      "title": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+      "url": "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-04T11:03:31+00:00",
+      "summary": "A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+      "summary_zh": "A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "9ad34bb0171365f2",
+      "title": "Amazon Looks To Expand Linux's Core Scheduling To Fend Off More Side Channel Attacks",
+      "url": "https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-04T01:29:14+00:00",
+      "summary": "The Linux kernel for several years now has supported the notion of core scheduling to address security issues around SMT/HT. With core scheduling up to now it's been focused on ensuring only trusted tasks can share a core with the SMT sibling and that any distrusted tasks are not simultaneously sharing a core via an SMT sibling. Amazon/AWS is now working on expanding the core scheduling to additional considerations for better isolating tasks in light of ongoing CPU side channel security concerns...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "Amazon拟扩展Linux核心调度，应对更多侧信道攻击",
+      "summary_zh": "Amazon/AWS正推动扩展Linux内核的核心调度，在SMT/HT场景下进一步隔离任务，应对持续的CPU侧信道安全风险。",
+      "why_it_matters_zh": "若相关方案落地，可降低SMT线程并发导致的跨任务数据泄露风险，并提升云端CPU安全隔离能力。",
+      "tags_zh": [
+        "Linux内核",
+        "核心调度",
+        "侧信道安全",
+        "SMT/HT",
+        "Amazon/AWS"
+      ]
+    },
+    {
+      "id": "128e13d420d6d1d8",
+      "title": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card",
+      "url": "https://www.cnx-software.com/2026/12/01/geniatech-apc3588-v2-edge-ai-box-combines-rockchip-rk3588-soc-and-rk1828-llm-accelerator-card/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-12-01T00:00:08+00:00",
+      "summary": "Geniatech APC3588-V2 is a Rockchip RK3588-powered “Edge AI computing box” also equipped with a Rockchip RK1828 accelerator card, delivering up to 20 TOPS of AI computing power for LLM workloads. The embedded system ships with up to 32GB DDR and 256GB eMMC flash, and offers two HDMI 2.1 outputs, one HDMI input (if the RK1828 is not populated), dual GbE, WiFI 6 and Bluetooth 5.4, optional 4G LTE/5G cellular connectivity, five USB-A/C ports, a terminal block with RS232, RS485, CAN bus, and GPIO, and more. Geniatech APC3588-V2 specifications: SoC – Rockchip RK3588 octa-core processor with CPU – 4x Cortex‑A76 cores @ up to 2.4 GHz, 4x Cortex‑A55 cores @ 1.8 GHz GPU – Arm Mali-G610 MP4 GPU Video decoder – 8Kp60 H.265, VP9, AVS2, 8Kp30 H.264 AVC/MVC, 4Kp60 AV1, 1080p60 MPEG-2/-1, VC-1, VP8 Video encoder – 8Kp30 H.265/H.264 video encoder AI accelerator – 6 TOPS NPU suitable for computer vision AI accelerator card – M.2 [...] The post Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "AI accelerator"
+      ],
+      "entities": [],
+      "score": 1.42,
+      "title_zh": "Geniatech APC3588-V2整合RK3588与RK1828 LLM加速卡",
+      "summary_zh": "Geniatech APC3588-V2采用Rockchip RK3588 SoC并配备RK1828加速卡，面向LLM负载提供最高20 TOPS算力，最高配32GB DDR、256GB eMMC及多种接口。",
+      "why_it_matters_zh": "该边缘AI设备将20 TOPS LLM算力与丰富接口结合，可拓展本地大模型推理及工业边缘部署场景。",
+      "tags_zh": [
+        "边缘AI",
+        "LLM加速",
+        "Rockchip RK3588",
+        "Rockchip RK1828",
+        "Geniatech"
+      ]
+    },
+    {
+      "id": "6ff37d48dbb975f9",
+      "title": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04",
+      "url": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-11-30T04:00:48+00:00",
+      "summary": "I’ve had the Radxa Dragon Q8B on my desk for a few months, and I finally had time to review the Qualcomm Snapdragon 8cx Gen 3 single board computer. So I’ll report my experience in this article with an unboxing, Armbian Ubuntu 26.04 installation to an SSD, benchmarks, feature testing, and power consumption measurements. Radxa Dragon Q8B unboxing The Dragon Q8B board ships in a plastic box with basic features such as an octa-core CPU with a 29+ TOPS AI accelerator, two 2.5GbE ports, support for 4Kp120 video output, PCIe Gen3, UFS 3.1, and LPDDR4X memory. The bottom side of the case has more details with specifications about the Qualcomm Snapdragon 8cx Gen 3 platform, maximum memory capacity (32GB), HDMI and dual USB-C video output, storage options (microSD, UFS module, NVMe SSD), USB 3.2/2.0 ports, GPIO header, power (20V/3A), and dimensions (100x75mm). It also comes with a sticker showing I [...] The post Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04 appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "AI accelerator"
+      ],
+      "entities": [],
+      "score": 1.42,
+      "title_zh": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04",
+      "summary_zh": "I’ve had the Radxa Dragon Q8B on my desk for a few months, and I finally had time to review the Qualcomm Snapdragon 8cx Gen 3 single board computer. So I’ll report my experience in this article with an unboxing, Armbian Ubuntu 26.04 installation to an SSD, benchmarks, feature testing, and power consumption measurements. Radxa Dragon Q8B unboxing The Dragon Q8B board ships in a plastic box with basic features such as an octa-core CPU with a 29+ TOPS AI accelerator, two 2.5GbE ports, support for 4Kp120 video output, PCIe Gen3, UFS 3.1, and LPDDR4X memory. The bottom side of the case has more details with specifications about the Qualcomm Snapdragon 8cx Gen 3 platform, maximum memory capacity (32GB), HDMI and dual USB-C video output, storage options (microSD, UFS module, NVMe SSD), USB 3.2/2.0 ports, GPIO header, power (20V/3A), and dimensions (100x75mm). It also comes with a sticker showing I [...] The post Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04 appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "AI accelerator"
+      ]
+    },
+    {
+      "id": "b7f0802bff86b2f0",
+      "title": "Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone",
+      "url": "https://www.cnx-software.com/2026/11/25/compact-tendryl-edge-ai-camera-packs-raspberry-pi-cm5-hailo-8-npu-12mp-sensor-speaker-and-microphone/",
+      "source": "CNX Software",
+      "category": "tech",
+      "published_at": "2026-11-25T04:21:50+00:00",
+      "summary": "Hellbender Tendryl Camera is an edge AI camera that integrates a Raspberry Pi CM5 module, a Hailo-8 AI accelerator, and a 12MP Raspberry Pi Camera Module 3, as well as a speaker and microphone, into a compact fanless enclosure. The camera features a CM5 module with 4GB of RAM, a 16GB eMMC flash, and a wireless module for WiFi 5 and Bluetooth 5.0 connectivity. Other features include a Gigabit Ethernet with PoE+, a full-sized HDMI output port, three USB-C ports for power, data, and OS flashing, a 6-axis IMU, and a temperature, humidity, and pressure sensor. The company says the Tendryl Camera is designed to quickly prototype and build computer vision applications. Tendryl Camera specifications: Compute Module – Raspberry Pi CM5 (CM5104016) SoC – Broadcom BCM2712 CPU – Quad-core Arm Cortex-A76 @ 2.4 GHz GPU – VideoCore VII @ 800 MHz with H.265 hardware video decoding Memory – 4GB RAM [...] The post Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone appeared first on CNX Software - Embedded Systems News .",
+      "tags": [
+        "AI accelerator"
+      ],
+      "entities": [],
+      "score": 1.42,
+      "title_zh": "Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone",
+      "summary_zh": "Hellbender Tendryl Camera is an edge AI camera that integrates a Raspberry Pi CM5 module, a Hailo-8 AI accelerator, and a 12MP Raspberry Pi Camera Module 3, as well as a speaker and microphone, into a compact fanless enclosure. The camera features a CM5 module with 4GB of RAM, a 16GB eMMC flash, and a wireless module for WiFi 5 and Bluetooth 5.0 connectivity. Other features include a Gigabit Ethernet with PoE+, a full-sized HDMI output port, three USB-C ports for power, data, and OS flashing, a 6-axis IMU, and a temperature, humidity, and pressure sensor. The company says the Tendryl Camera is designed to quickly prototype and build computer vision applications. Tendryl Camera specifications: Compute Module – Raspberry Pi CM5 (CM5104016) SoC – Broadcom BCM2712 CPU – Quad-core Arm Cortex-A76 @ 2.4 GHz GPU – VideoCore VII @ 800 MHz with H.265 hardware video decoding Memory – 4GB RAM [...] The post Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone appeared first on CNX Software - Embedded Systems News .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "AI accelerator"
+      ]
+    }
+  ],
+  "errors": [],
+  "translation": {
+    "language": "zh-CN",
+    "model": "MiniMax-M3",
+    "translated_items": 6,
+    "total_items": 54,
+    "errors": [
+      "batch 1: MiniMax response did not contain a JSON array",
+      "batch 2: MiniMax response did not contain a JSON array",
+      "batch 3: MiniMax response did not contain a JSON array",
+      "batch 4: MiniMax response did not contain a JSON array",
+      "batch 5: MiniMax response did not contain a JSON array",
+      "batch 6: MiniMax response did not contain a JSON array",
+      "batch 7: MiniMax response did not contain a JSON array",
+      "batch 8: MiniMax response did not contain a JSON array",
+      "batch 9: MiniMax response did not contain a JSON array",
+      "batch 11: MiniMax response did not contain a JSON array",
+      "batch 12: MiniMax response did not contain a JSON array",
+      "batch 13: MiniMax response did not contain a JSON array",
+      "batch 14: MiniMax response did not contain a JSON array",
+      "batch 15: MiniMax response did not contain a JSON array",
+      "batch 16: MiniMax response did not contain a JSON array",
+      "batch 17: MiniMax response did not contain a JSON array",
+      "batch 19: MiniMax response did not contain a JSON array",
+      "batch 20: MiniMax response did not contain a JSON array",
+      "batch 21: MiniMax response did not contain a JSON array",
+      "batch 22: MiniMax returned incomplete JSON at character 439",
+      "batch 23: MiniMax response did not contain a JSON array",
+      "batch 24: MiniMax response did not contain a JSON array",
+      "batch 25: MiniMax response did not contain a JSON array",
+      "batch 27: MiniMax response did not contain a JSON array"
+    ],
+    "generated_at": "2026-12-06T07:51:39.634765+00:00"
+  }
+}
