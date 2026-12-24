@@ -1,0 +1,1064 @@
+{
+  "generated_at": "2026-12-24T06:17:52.849178+00:00",
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "06b3586ca14b6da8",
+      "title": "Specification-Guided Detection of ISA Conformance Bugs in RISC-V Emulators",
+      "url": "https://arxiv.org/abs/2612.29566v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-17T19:21:00+00:00",
+      "summary": "Instruction Set Architecture (ISA) emulators simulate the architectural behavior of physical CPUs for prototyping and testing. As substitutes for real hardware, deviations from ISA specifications can lead to serious downstream consequences, including security vulnerabilities from incorrectly validated firmware behavior. Existing approaches for detecting ISA conformance bugs rely primarily on white-box techniques, but their lack of specification awareness limits coverage and often requires substantial resources, such as physical hardware as an oracle. Recognizing these limitations, we propose OculusISA, a specification-guided black-box framework that leverages an agentic workflow to detect ISA conformance bugs. The framework first performs structured retrieval of architectural specifications from ISA manuals and transforms them into a formal representation that can be machine-checked and iteratively refined by agents. Based on these rules, it generates test cases via a state-guided synthesis process built on a shared test harness design. Subsequent stages further refine both the extracted specifications and generated tests to improve coverage and accuracy. In a RISC-V case study, OculusISA outperforms baseline agentic workflows in specification coverage, test accuracy, detection effectiveness, and cost efficiency. It also uncovers 44 new ISA conformance bugs in widely used emulators, including QEMU, RVVM, and Renode, demonstrating its practical utility.",
+      "tags": [
+        "QEMU",
+        "RISC-V",
+        "RVV"
+      ],
+      "entities": [],
+      "score": 2.61,
+      "title_zh": "Specification-Guided Detection of ISA Conformance Bugs in RISC-V Emulators",
+      "summary_zh": "Instruction Set Architecture (ISA) emulators simulate the architectural behavior of physical CPUs for prototyping and testing. As substitutes for real hardware, deviations from ISA specifications can lead to serious downstream consequences, including security vulnerabilities from incorrectly validated firmware behavior. Existing approaches for detecting ISA conformance bugs rely primarily on white-box techniques, but their lack of specification awareness limits coverage and often requires substantial resources, such as physical hardware as an oracle. Recognizing these limitations, we propose OculusISA, a specification-guided black-box framework that leverages an agentic workflow to detect ISA conformance bugs. The framework first performs structured retrieval of architectural specifications from ISA manuals and transforms them into a formal representation that can be machine-checked and iteratively refined by agents. Based on these rules, it generates test cases via a state-guided synthesis process built on a shared test harness design. Subsequent stages further refine both the extracted specifications and generated tests to improve coverage and accuracy. In a RISC-V case study, OculusISA outperforms baseline agentic workflows in specification coverage, test accuracy, detection effectiveness, and cost efficiency. It also uncovers 44 new ISA conformance bugs in widely used emulators, including QEMU, RVVM, and Renode, demonstrating its practical utility.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "QEMU",
+        "RISC-V",
+        "RVV"
+      ]
+    },
+    {
+      "id": "502660ca7a8f5129",
+      "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+      "url": "https://arxiv.org/abs/2612.21969v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-14T10:56:42+00:00",
+      "summary": "Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in AI inference, increasing the relative importance of non-GEMM operators such as non-linearities. As the set of non-linear functions used in AI models keeps evolving, addressing this shifting bottleneck requires programmable solutions that retain both flexibility and acceleration. However, existing programmable solutions present limitations: some target a single function, others require control and status registers (CSRs) to configure execution, and those that do account for quantization derive their precision allocation empirically, per function and per model, without offering a transferable operator-level criterion. To close this gap, we propose a self-contained RISC-V vector (RVV) instruction set architecture (ISA) extension for seven non-linear primitives across FP32, BF16, and FP16, guided by precision targets set by the storage format for quantized inference and validated against a high-precision mpmath reference across multiple datatypes. We validate our approximations end-to-end on RoBERTa, DeiT-Tiny, and Qwen2-0.5B, where task-level accuracy loss stays under 1% compared to exact functions, while our ISA extension delivers 1.05x-3.45x speedup over optimized RVV software baselines. Energy and area costs lead the state-of-the-art for flexible non-linear function acceleration, achieving 2.4 pJ/Op in a 12 nm node and only 25 kGE area overhead per floating-point unit (FPU) by reusing existing FPU sub-units in parallel.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ],
+      "entities": [],
+      "score": 2.61,
+      "title_zh": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+      "summary_zh": "Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in AI inference, increasing the relative importance of non-GEMM operators such as non-linearities. As the set of non-linear functions used in AI models keeps evolving, addressing this shifting bottleneck requires programmable solutions that retain both flexibility and acceleration. However, existing programmable solutions present limitations: some target a single function, others require control and status registers (CSRs) to configure execution, and those that do account for quantization derive their precision allocation empirically, per function and per model, without offering a transferable operator-level criterion. To close this gap, we propose a self-contained RISC-V vector (RVV) instruction set architecture (ISA) extension for seven non-linear primitives across FP32, BF16, and FP16, guided by precision targets set by the storage format for quantized inference and validated against a high-precision mpmath reference across multiple datatypes. We validate our approximations end-to-end on RoBERTa, DeiT-Tiny, and Qwen2-0.5B, where task-level accuracy loss stays under 1% compared to exact functions, while our ISA extension delivers 1.05x-3.45x speedup over optimized RVV software baselines. Energy and area costs lead the state-of-the-art for flexible non-linear function acceleration, achieving 2.4 pJ/Op in a 12 nm node and only 25 kGE area overhead per floating-point unit (FPU) by reusing existing FPU sub-units in parallel.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector",
+        "RVV"
+      ]
+    },
+    {
+      "id": "ca0904b322afb26c",
+      "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+      "url": "https://arxiv.org/abs/2612.25365v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-15T19:14:34+00:00",
+      "summary": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing one of the most aggressive approaches. Ternary models use weights in the set {-1, 0, 1} (equivalent to about 1.58 bits per weight). While most hardware proposals target standalone FPGA or ASIC accelerators, current general-purpose processors natively support instructions that can accelerate these kinds of workloads. However, most accelerator proposals work with values down to only 8 bits, forcing software inference engines to unpack quantized weights before computation. In this work, we evaluate the implementation of a lightweight, dedicated functional unit (FU) in an open-source, in-order RISC-V processor (Rocket) that can natively execute single-cycle SIMD dot products on packed ternary weights via a custom instruction. Our implementation spans the full stack from Chisel RTL to the bitnet.cpp/llama.cpp inference framework. At the kernel level (ggml vec dot i2 i8 s), FPGA prototyping via Chipyard achieves a 10.58x speedup over a scalar baseline with only a 1.25% LUT increase (single-core Rocket). This speedup exceeds those of three configurations of the Saturn RISC-V vector unit (1.83x to 3.34x speedup at 2.36x to 3.59x tile LUT utilization). When running llama-cli on Debian Linux, our FU achieves a 3.24x speedup with one thread and a 2.70x speedup with four threads on a 1B-parameter model. Function-level profiling on a 350M-parameter model confirms that the FU reduces quantized dot-product execution time to 5%, shifting the remaining bottleneck to unquantized FP16 layers and suggesting potential for further gains on larger models.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "Exploring Hardware Support for Ternary LLMs in CPUs",
+      "summary_zh": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing one of the most aggressive approaches. Ternary models use weights in the set {-1, 0, 1} (equivalent to about 1.58 bits per weight). While most hardware proposals target standalone FPGA or ASIC accelerators, current general-purpose processors natively support instructions that can accelerate these kinds of workloads. However, most accelerator proposals work with values down to only 8 bits, forcing software inference engines to unpack quantized weights before computation. In this work, we evaluate the implementation of a lightweight, dedicated functional unit (FU) in an open-source, in-order RISC-V processor (Rocket) that can natively execute single-cycle SIMD dot products on packed ternary weights via a custom instruction. Our implementation spans the full stack from Chisel RTL to the bitnet.cpp/llama.cpp inference framework. At the kernel level (ggml vec dot i2 i8 s), FPGA prototyping via Chipyard achieves a 10.58x speedup over a scalar baseline with only a 1.25% LUT increase (single-core Rocket). This speedup exceeds those of three configurations of the Saturn RISC-V vector unit (1.83x to 3.34x speedup at 2.36x to 3.59x tile LUT utilization). When running llama-cli on Debian Linux, our FU achieves a 3.24x speedup with one thread and a 2.70x speedup with four threads on a 1B-parameter model. Function-level profiling on a 350M-parameter model confirms that the FU reduces quantized dot-product execution time to 5%, shifting the remaining bottleneck to unquantized FP16 layers and suggesting potential for further gains on larger models.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector"
+      ]
+    },
+    {
+      "id": "8b946ec1578c2f07",
+      "title": "relSpatz: A Low-Cost End-to-End Fault-Tolerant RISC-V Vector Cluster for AI in Space",
+      "url": "https://arxiv.org/abs/2612.23366v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-14T21:58:36+00:00",
+      "summary": "Vector processors with reduced-precision floating-point support are a promising architectural paradigm to accelerate modern AI workloads on board autonomous space systems, due to their favorable balance between programmability, performance, and energy efficiency. However, radiation-induced single-event effects (SEEs) challenge reliable AI execution on such processors. Applying conventional component-wise or coarse-grained fault-tolerance techniques based on Error Correcting Code (ECC) and Dual/Triple Modular Redundancy (DMR/TMR) incur substantial area and power overhead. We present relSpatz, a low-cost end-to-end fault-tolerant RISC-V vector cluster based on three techniques. First, we introduce end-to-end protection of the vector memory-access path, combining ECC-protected payload and transaction fields, without per-component re-encoding or re-voting, and applying TMR only to handshakes. Second, we introduce a reduced-precision FPU shadow checker that computes and checks floating-point operations at lower precision, while retaining the original dynamic range. This reduces FPU-protection area overhead by 64% compared with bit-exact full DMR, while tolerating small numerical deviations absorbed by AI algorithms. Third, we protect the low-footprint scalar core with TMR and the instruction-cache hierarchy with parity. relSpatz reduces dangerous fault outcomes by 99.9% over the unprotected Spatz baseline, introducing only 33.3% area overhead with a maximum-frequency degradation of only 8% and less than 10% throughput degradation on fault-free MatMul execution. Compared to a conventional component-wise protection design with full FPU duplication, ECC protection on memory elements, and TMR on control blocks, relSpatz reduces area by 16.1% and reduces power consumption on dense AI kernels by up to 31.5%.",
+      "tags": [
+        "RISC-V",
+        "RISC-V Vector"
+      ],
+      "entities": [],
+      "score": 2.49,
+      "title_zh": "relSpatz: A Low-Cost End-to-End Fault-Tolerant RISC-V Vector Cluster for AI in Space",
+      "summary_zh": "Vector processors with reduced-precision floating-point support are a promising architectural paradigm to accelerate modern AI workloads on board autonomous space systems, due to their favorable balance between programmability, performance, and energy efficiency. However, radiation-induced single-event effects (SEEs) challenge reliable AI execution on such processors. Applying conventional component-wise or coarse-grained fault-tolerance techniques based on Error Correcting Code (ECC) and Dual/Triple Modular Redundancy (DMR/TMR) incur substantial area and power overhead. We present relSpatz, a low-cost end-to-end fault-tolerant RISC-V vector cluster based on three techniques. First, we introduce end-to-end protection of the vector memory-access path, combining ECC-protected payload and transaction fields, without per-component re-encoding or re-voting, and applying TMR only to handshakes. Second, we introduce a reduced-precision FPU shadow checker that computes and checks floating-point operations at lower precision, while retaining the original dynamic range. This reduces FPU-protection area overhead by 64% compared with bit-exact full DMR, while tolerating small numerical deviations absorbed by AI algorithms. Third, we protect the low-footprint scalar core with TMR and the instruction-cache hierarchy with parity. relSpatz reduces dangerous fault outcomes by 99.9% over the unprotected Spatz baseline, introducing only 33.3% area overhead with a maximum-frequency degradation of only 8% and less than 10% throughput degradation on fault-free MatMul execution. Compared to a conventional component-wise protection design with full FPU duplication, ECC protection on memory elements, and TMR on control blocks, relSpatz reduces area by 16.1% and reduces power consumption on dense AI kernels by up to 31.5%.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISC-V Vector"
+      ]
+    },
+    {
+      "id": "fe084b1b1a92917a",
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+      "url": "https://arxiv.org/abs/2612.39325v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-23T15:17:34+00:00",
+      "summary": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+      "summary_zh": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "a01734cb27523b59",
+      "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+      "url": "https://arxiv.org/abs/2612.38323v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-23T04:52:25+00:00",
+      "summary": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have developed a closed-loop pipeline comprising a parameterized hardware template compiler, an Icarus Verilog simulation wrapper for Signal-to-Quantization-Noise Ratio (SQNR) evaluation, and a dual physical synthesis chain (Yosys+OpenROAD and Xilinx Vivado) for precise area, power, and timing extraction. The template dynamically explores multi-stage precision scaling between FP4 (E2M1) and FP8 (E4M3) formats. Driven by multi-objective cost functions, EvoFFT autonomously converges upon a non-dominated front over the evaluated space of optimized cores across transform lengths. Its efficacy is shown by integrating a 256-point Pareto-optimal core into a RISC-V SoC. This work shifts from static design to automated hardware-software co-synthesis.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+      "summary_zh": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have developed a closed-loop pipeline comprising a parameterized hardware template compiler, an Icarus Verilog simulation wrapper for Signal-to-Quantization-Noise Ratio (SQNR) evaluation, and a dual physical synthesis chain (Yosys+OpenROAD and Xilinx Vivado) for precise area, power, and timing extraction. The template dynamically explores multi-stage precision scaling between FP4 (E2M1) and FP8 (E4M3) formats. Driven by multi-objective cost functions, EvoFFT autonomously converges upon a non-dominated front over the evaluated space of optimized cores across transform lengths. Its efficacy is shown by integrating a 256-point Pareto-optimal core into a RISC-V SoC. This work shifts from static design to automated hardware-software co-synthesis.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "198842552284049e",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-21T18:53:11+00:00",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "summary_zh": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "06aff3e8dea2cb6e",
+      "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
+      "url": "https://arxiv.org/abs/2612.33582v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-20T19:22:56+00:00",
+      "summary": "Human designers typically optimize a chip for performance first, then add security while limiting the performance impact. We introduce BRACE, which automates design and verification using Blue Agents and integrates confidentiality enforcement with a Red Agent. BRACE integrates performance and security constraints through iterative refinement in an agentic flow that alternates design improvement with security evaluation. Our flow adopts a formal specification through leakage contracts, which allows a strict separation of design concerns between the designer and attacker. The leakage contracts can be chosen from a repository of existing contracts or new ones can be generated using LLM tools. A Red Agent challenges each Blue Team design candidate with a contract-derived victim-and-probe differential fast test and reports confirmed violations for revision. A candidate design is accepted when it passes the fast check, a self-composition bounded model check if it exists, and the performance metrics. We demonstrate BRACE by synthesizing a RISC-V processor design against a constant-time contract. The Blue Team's branch predictor passes all functional tests yet is flagged by the Red Agent to leak branch outcomes. BRACE iterates the Blue Team to a passing predictor with less than 1\\% CPI overhead. As a proxy for a multi-cycle instruction, BRACE finds no violation in a fixed four-cycle multiplier design, but catches two deliberately leaky variants to confirm the check. For the instruction cache, it finds that a fetch discarded after a mispredicted branch changes cache timing, and repairs it while improving performance. These results show that an autonomous Agentic flow that integrates security into the design process can design, verify, and fix confidentiality leaks, while meeting security goals and performance constraints.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
+      "summary_zh": "Human designers typically optimize a chip for performance first, then add security while limiting the performance impact. We introduce BRACE, which automates design and verification using Blue Agents and integrates confidentiality enforcement with a Red Agent. BRACE integrates performance and security constraints through iterative refinement in an agentic flow that alternates design improvement with security evaluation. Our flow adopts a formal specification through leakage contracts, which allows a strict separation of design concerns between the designer and attacker. The leakage contracts can be chosen from a repository of existing contracts or new ones can be generated using LLM tools. A Red Agent challenges each Blue Team design candidate with a contract-derived victim-and-probe differential fast test and reports confirmed violations for revision. A candidate design is accepted when it passes the fast check, a self-composition bounded model check if it exists, and the performance metrics. We demonstrate BRACE by synthesizing a RISC-V processor design against a constant-time contract. The Blue Team's branch predictor passes all functional tests yet is flagged by the Red Agent to leak branch outcomes. BRACE iterates the Blue Team to a passing predictor with less than 1\\% CPI overhead. As a proxy for a multi-cycle instruction, BRACE finds no violation in a fixed four-cycle multiplier design, but catches two deliberately leaky variants to confirm the check. For the instruction cache, it finds that a fetch discarded after a mispredicted branch changes cache timing, and repairs it while improving performance. These results show that an autonomous Agentic flow that integrates security into the design process can design, verify, and fix confidentiality leaks, while meeting security goals and performance constraints.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ef0d4060ea31c70c",
+      "title": "MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs",
+      "url": "https://arxiv.org/abs/2612.33574v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-20T19:05:09+00:00",
+      "summary": "Microscaling floating-point (MXFP) quantization enables efficient LLM inference, but it remains challenging to (1) support multiple formats efficiently in hardware, and (2) evaluate their system-level tradeoffs. We present MxGemmini, an open-source MX accelerator generator for hardware-software co-design of mixed-precision LLM inference. MxGemmini features a fused, configurable processing element (PE) supporting all 25 MXFP4/6/8 format pairings through shared arithmetic, with runtime format selection and optional lookup-table (LUT) projection to improve higher-precision throughput. Per-instruction precision state enables format and LUT configuration changes without pipeline drains. MxGemmini integrates bit-exact LLM evaluation, ASIC area and power, and cycle-accurate RISC-V SoC simulation in one flow. In 16 nm, the fused PE reduces area by 1.8-6.4x compared with per-pair datapaths. Across three LLMs, mixed-precision inference runs at 95-97% of ideal speedup and 2.0-2.7x the energy efficiency of uniform MXFP8. Further hardware-aware optimizations improve area efficiency by up to 1.56x through LUT projection, and reduce perplexity by up to 19% at equal energy through energy-aware precision allocation and configurable requantization scale formats.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs",
+      "summary_zh": "Microscaling floating-point (MXFP) quantization enables efficient LLM inference, but it remains challenging to (1) support multiple formats efficiently in hardware, and (2) evaluate their system-level tradeoffs. We present MxGemmini, an open-source MX accelerator generator for hardware-software co-design of mixed-precision LLM inference. MxGemmini features a fused, configurable processing element (PE) supporting all 25 MXFP4/6/8 format pairings through shared arithmetic, with runtime format selection and optional lookup-table (LUT) projection to improve higher-precision throughput. Per-instruction precision state enables format and LUT configuration changes without pipeline drains. MxGemmini integrates bit-exact LLM evaluation, ASIC area and power, and cycle-accurate RISC-V SoC simulation in one flow. In 16 nm, the fused PE reduces area by 1.8-6.4x compared with per-pair datapaths. Across three LLMs, mixed-precision inference runs at 95-97% of ideal speedup and 2.0-2.7x the energy efficiency of uniform MXFP8. Further hardware-aware optimizations improve area efficiency by up to 1.56x through LUT projection, and reduce perplexity by up to 19% at equal energy through energy-aware precision allocation and configurable requantization scale formats.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "eb64d8012b0e1b30",
+      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+      "url": "https://arxiv.org/abs/2612.31117v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-18T16:39:06+00:00",
+      "summary": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side: pushing out the Pareto frontier of accuracy, memory footprint, and throughput within the constraints of hardware already in the field. Given the extensive work on post-training quantization, we choose it as the primary compression lever and treat it as a full inference-stack optimization problem, jointly optimizing accuracy, storage, and throughput rather than minimizing quantization error alone. We account for hardware features such as supported data formats, computational units, and the instruction set architecture, alongside structural constraints imposed by the runtime and compiler. Beyond the formats natively supported by the hardware, we treat the format design space itself -- element and scale datatypes, group size, and hierarchical scales -- as part of the optimization process, covering standardized block formats such as MXFP and NVFP as well as non-standard constructions. Algorithmically, we evaluate mixed-precision allocation and codebook-based quantization across dense and mixture-of-experts models from 4B to 35B parameters. We share insights on what works well on paper and what actually improves the Pareto frontier for models deployed on edge silicon. We demonstrate our hardware-aware quantization methodology on a many-core edge accelerator with over a thousand RISC-V cores, achieving 38%, 67%, and 24% decode speedups over the llama.cpp K-quant of equal storage at 4.3x, 3.7x and 3.3x weight-memory reduction over BF16, within one point of its mean accuracy, on Qwen3.5-35B-A3B, Qwen3.5-4B, and Llama-3.1-8B respectively.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+      "summary_zh": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side: pushing out the Pareto frontier of accuracy, memory footprint, and throughput within the constraints of hardware already in the field. Given the extensive work on post-training quantization, we choose it as the primary compression lever and treat it as a full inference-stack optimization problem, jointly optimizing accuracy, storage, and throughput rather than minimizing quantization error alone. We account for hardware features such as supported data formats, computational units, and the instruction set architecture, alongside structural constraints imposed by the runtime and compiler. Beyond the formats natively supported by the hardware, we treat the format design space itself -- element and scale datatypes, group size, and hierarchical scales -- as part of the optimization process, covering standardized block formats such as MXFP and NVFP as well as non-standard constructions. Algorithmically, we evaluate mixed-precision allocation and codebook-based quantization across dense and mixture-of-experts models from 4B to 35B parameters. We share insights on what works well on paper and what actually improves the Pareto frontier for models deployed on edge silicon. We demonstrate our hardware-aware quantization methodology on a many-core edge accelerator with over a thousand RISC-V cores, achieving 38%, 67%, and 24% decode speedups over the llama.cpp K-quant of equal storage at 4.3x, 3.7x and 3.3x weight-memory reduction over BF16, within one point of its mean accuracy, on Qwen3.5-35B-A3B, Qwen3.5-4B, and Llama-3.1-8B respectively.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "044a45ad8c01b7e8",
+      "title": "HPIC: A High Performance Instruction Cache for RISC-V manycores",
+      "url": "https://arxiv.org/abs/2612.26480v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-16T12:34:33+00:00",
+      "summary": "Today's compute power requirements forced Europe to seek for alternatives like RISC-V to avoid relying on foreign industries. Nevertheless, the only option to equal its industrial competitors capabilities is by manycore configurations. This is where OpenPiton with its up to 64 Ki cores/chip scalability takes the spotlight. Nevertheless, OpenPiton's instruction cache is a simple model that can be optimized. Thus, the objective of this work is to explain the implementation, verification, synthesis and analysis of a newer instruction cache called HPIC. The HPIC keeps the same interfaces and compatibility as its predecessor. This HPIC achieves a geometric mean speedup of 1.06x on extra-large benchmarks after adding a prefetch module. Its logic is redistributed into 4 stages that allows to increase its frequency up to 2.3 GHz in 7nm technology while maintaining a 2-cycle hit latency.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "HPIC: A High Performance Instruction Cache for RISC-V manycores",
+      "summary_zh": "Today's compute power requirements forced Europe to seek for alternatives like RISC-V to avoid relying on foreign industries. Nevertheless, the only option to equal its industrial competitors capabilities is by manycore configurations. This is where OpenPiton with its up to 64 Ki cores/chip scalability takes the spotlight. Nevertheless, OpenPiton's instruction cache is a simple model that can be optimized. Thus, the objective of this work is to explain the implementation, verification, synthesis and analysis of a newer instruction cache called HPIC. The HPIC keeps the same interfaces and compatibility as its predecessor. This HPIC achieves a geometric mean speedup of 1.06x on extra-large benchmarks after adding a prefetch module. Its logic is redistributed into 4 stages that allows to increase its frequency up to 2.3 GHz in 7nm technology while maintaining a 2-cycle hit latency.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "8338eba3183f9bc7",
+      "title": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
+      "url": "https://arxiv.org/abs/2612.25480v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-15T21:04:17+00:00",
+      "summary": "Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a framework that automates compositional proofs on large hardware designs such as OoO cores using LLMs. Two challenges arise: soundness, since LLMs can hallucinate false lemmas and produce unsound reasoning; and the efficiency of proof search. Dovetail addresses both challenges. To ensure soundness, we introduce the proof graph, a data structure where nodes encode lemmas and edges encode the assume-guarantee relationships between lemmas in a given compositional proof. Confining proofs to the strategy imposed by this proof graph makes them mechanically checkable by a small trusted computing base (TCB), which detects and eliminates unsound reasoning. To facilitate efficient proof search, we extend the proof graph to support multi-cycle invariants and sound reasoning about circular dependencies in the design and proof. In addition, Dovetail's search algorithm guides LLM agents to construct the graph incrementally, using frequent model-checking feedback to detect incorrect candidate lemmas early and redirect the search. Further optimizations and a CEGAR-inspired agent harness design lead to an algorithm that is efficient in practice. We evaluate Dovetail on MegaBOOM, a state-of-the-art OoO RISC-V core with 1.3 million bits of state. Across 25 selected designer assertions, Dovetail fully proves and certifies 10 assertions and refutes 1 via a 2,048-cycle concrete counterexample program, outperforming monolithic IC3, which proved only 4.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
+      "summary_zh": "Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a framework that automates compositional proofs on large hardware designs such as OoO cores using LLMs. Two challenges arise: soundness, since LLMs can hallucinate false lemmas and produce unsound reasoning; and the efficiency of proof search. Dovetail addresses both challenges. To ensure soundness, we introduce the proof graph, a data structure where nodes encode lemmas and edges encode the assume-guarantee relationships between lemmas in a given compositional proof. Confining proofs to the strategy imposed by this proof graph makes them mechanically checkable by a small trusted computing base (TCB), which detects and eliminates unsound reasoning. To facilitate efficient proof search, we extend the proof graph to support multi-cycle invariants and sound reasoning about circular dependencies in the design and proof. In addition, Dovetail's search algorithm guides LLM agents to construct the graph incrementally, using frequent model-checking feedback to detect incorrect candidate lemmas early and redirect the search. Further optimizations and a CEGAR-inspired agent harness design lead to an algorithm that is efficient in practice. We evaluate Dovetail on MegaBOOM, a state-of-the-art OoO RISC-V core with 1.3 million bits of state. Across 25 selected designer assertions, Dovetail fully proves and certifies 10 assertions and refutes 1 via a 2,048-cycle concrete counterexample program, outperforming monolithic IC3, which proved only 4.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "a093c37bc8337101",
+      "title": "TMRX: An Automated Triple Modular Redundancy eXpansion Framework",
+      "url": "https://arxiv.org/abs/2612.24570v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-15T14:35:34+00:00",
+      "summary": "TMR is widely used to harden hardware against single-event effects (SEEs) in safety-critical domains. However, applying it to a complete SoC raises two challenges. Different modules require TMR at different granularities, from logic-level replication to the replication of entire macros, which makes manual insertion labor-intensive and error-prone. Moreover, synthesis merges the functionally equivalent replicas unless constraints are added, which degrade optimization quality. Existing automation tools at the RTL rely on source-code directives and still require such synthesis constraints, while the built-in TMR of commercial synthesis tools targets registers only, which leaves combinational logic unprotected. To close this gap, we present TMRX, an open-source Yosys plugin for selective, netlist-level automated TMR insertion. TMRX inserts redundancy after logic optimization, preserving the replicas without constraints while retaining unrestricted logic optimization of the unprotected design. A hierarchical configuration combines logic-level TMR, module-level TMR, and unprotected modules in one design without source modifications. We formally verify the transformed netlists against the unprotected designs, and evaluate physical implementation cost with OpenROAD and fault tolerance with primitive-level fault injection on the synthesized netlists. On four standalone modules, TMRX and the state-of-the-art RTL-level TMRG flow in its most reliable configuration both mask 100% of the injected faults at comparable area and frequency, whereas register-level TMR does not protect from 8% to 23% of the faults. On the Croc RISC-V SoC, TMRX masks 90% of the faults that cause failures in the unprotected design, and no residual failure originates in the replicated logic. On this control-dominated design, TMRX needs a 5.4% smaller die than TMRG and loses 3.8% of the baseline frequency instead of 9.8%.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "TMRX: An Automated Triple Modular Redundancy eXpansion Framework",
+      "summary_zh": "TMR is widely used to harden hardware against single-event effects (SEEs) in safety-critical domains. However, applying it to a complete SoC raises two challenges. Different modules require TMR at different granularities, from logic-level replication to the replication of entire macros, which makes manual insertion labor-intensive and error-prone. Moreover, synthesis merges the functionally equivalent replicas unless constraints are added, which degrade optimization quality. Existing automation tools at the RTL rely on source-code directives and still require such synthesis constraints, while the built-in TMR of commercial synthesis tools targets registers only, which leaves combinational logic unprotected. To close this gap, we present TMRX, an open-source Yosys plugin for selective, netlist-level automated TMR insertion. TMRX inserts redundancy after logic optimization, preserving the replicas without constraints while retaining unrestricted logic optimization of the unprotected design. A hierarchical configuration combines logic-level TMR, module-level TMR, and unprotected modules in one design without source modifications. We formally verify the transformed netlists against the unprotected designs, and evaluate physical implementation cost with OpenROAD and fault tolerance with primitive-level fault injection on the synthesized netlists. On four standalone modules, TMRX and the state-of-the-art RTL-level TMRG flow in its most reliable configuration both mask 100% of the injected faults at comparable area and frequency, whereas register-level TMR does not protect from 8% to 23% of the faults. On the Croc RISC-V SoC, TMRX masks 90% of the faults that cause failures in the unprotected design, and no residual failure originates in the replicated logic. On this control-dominated design, TMRX needs a 5.4% smaller die than TMRG and loses 3.8% of the baseline frequency instead of 9.8%.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "8fb5cd00bdd53ebf",
+      "title": "EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators",
+      "url": "https://arxiv.org/abs/2612.23110v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-14T17:24:04+00:00",
+      "summary": "Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions. Unfortunately, these approaches cannot support the runtime computational variability of emerging adaptive AI applications, where tensor shapes and operator parameters change dynamically. To address this challenge, we present Edge Dynamic Mapper (EDMA), a lightweight on-device mapping engine that generates execution schedules for dynamic DNN operators on extreme-edge accelerators. Given runtime tensor dimensions, EDMA first determines a memory-feasible main tile with a throughput-driven greedy search guided by a learned cost model, occupying only \\SI{116}{\\byte} of memory. In a second stage, the engine optimizes tile order to maximize data reuse and minimize memory transfers. We evaluate EDMA on an extreme-edge platform comprising an 8-core RISC-V accelerator with \\SI{256}{\\kilo \\byte} of scratchpad memory. Across convolutional workloads, EDMA identifies schedules with throughput comparable to exhaustive and state-of-the-art search methods while requiring $6$--$12\\times$ fewer schedule evaluations. On end-to-end dynamic DNN inference, it outperforms state-of-the-art dynamic mappers by $1.65$--$5.81\\times$ while remaining within $10.9\\%$ of static deployments, incurring only $4.3\\%$ runtime overhead.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators",
+      "summary_zh": "Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions. Unfortunately, these approaches cannot support the runtime computational variability of emerging adaptive AI applications, where tensor shapes and operator parameters change dynamically. To address this challenge, we present Edge Dynamic Mapper (EDMA), a lightweight on-device mapping engine that generates execution schedules for dynamic DNN operators on extreme-edge accelerators. Given runtime tensor dimensions, EDMA first determines a memory-feasible main tile with a throughput-driven greedy search guided by a learned cost model, occupying only \\SI{116}{\\byte} of memory. In a second stage, the engine optimizes tile order to maximize data reuse and minimize memory transfers. We evaluate EDMA on an extreme-edge platform comprising an 8-core RISC-V accelerator with \\SI{256}{\\kilo \\byte} of scratchpad memory. Across convolutional workloads, EDMA identifies schedules with throughput comparable to exhaustive and state-of-the-art search methods while requiring $6$--$12\\times$ fewer schedule evaluations. On end-to-end dynamic DNN inference, it outperforms state-of-the-art dynamic mappers by $1.65$--$5.81\\times$ while remaining within $10.9\\%$ of static deployments, incurring only $4.3\\%$ runtime overhead.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "089447b7bf82a849",
+      "title": "MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI",
+      "url": "https://arxiv.org/abs/2612.21166v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-13T21:18:57+00:00",
+      "summary": "Emerging physical Artificial Intelligence (AI) workloads, such as vision-based robotics, require orders-of-magnitude higher performance than previous-generation Convolutional Neural Networks. Mesh-of-tiles architectures with many clusters connected by a Network-on-Chip (NoC) have recently been popularised as an architectural paradigm to enable scale-out of existing architectures tailored for high energy efficiency. Understanding the trade-offs in designing such systems is therefore necessary to enable sound choices from an early stage. However, many existing mesh-of-tiles templates are closed-source, whereas most academic efforts focus on matrix multiplication performance. In this work, our contributions are the following. We introduce MAGIA, an open, parametric, and scalable mesh-of-tiles architecture built on heterogeneous vector (RISC-V Zve32d) and tensor clusters. We define a simple domain-specific language (DSL), called mgc, that can be used to express parallelism and pipelining execution patterns on a mesh-of-tiles architecture in a compact, human-readable way. We use mgc to conduct an extensive design-space exploration of key MAGIA architectural parameters, such as tensor unit size, number of vector lanes, and NoC bandwidth, across complete networks from highly diverse computer vision and physical AI workloads.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI",
+      "summary_zh": "Emerging physical Artificial Intelligence (AI) workloads, such as vision-based robotics, require orders-of-magnitude higher performance than previous-generation Convolutional Neural Networks. Mesh-of-tiles architectures with many clusters connected by a Network-on-Chip (NoC) have recently been popularised as an architectural paradigm to enable scale-out of existing architectures tailored for high energy efficiency. Understanding the trade-offs in designing such systems is therefore necessary to enable sound choices from an early stage. However, many existing mesh-of-tiles templates are closed-source, whereas most academic efforts focus on matrix multiplication performance. In this work, our contributions are the following. We introduce MAGIA, an open, parametric, and scalable mesh-of-tiles architecture built on heterogeneous vector (RISC-V Zve32d) and tensor clusters. We define a simple domain-specific language (DSL), called mgc, that can be used to express parallelism and pipelining execution patterns on a mesh-of-tiles architecture in a compact, human-readable way. We use mgc to conduct an extensive design-space exploration of key MAGIA architectural parameters, such as tensor unit size, number of vector lanes, and NoC bandwidth, across complete networks from highly diverse computer vision and physical AI workloads.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "a456304867b1634f",
+      "title": "PATRONUS: Decoupling RISC-V Confidential VMs from the Hypervisor via Secure Domain Resource Management",
+      "url": "https://arxiv.org/abs/2612.20815v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-13T14:33:58+00:00",
+      "summary": "The Confidential Virtual Machine (CVM) provides an isolation framework that enables cloud tenants to securely access cloud services, even when the hypervisor is untrusted or potentially compromised. However, the hypervisor can introduce attack primitives, such as interrupt injection or the abuse of address-space identifiers (ASIDs), since runtime resources remain under its control. In this paper, we present PATRONUS, a RISC-V CVM framework that relocates runtime resource management into CVM domains through hardware-software co-design. Specifically, each CVM is encapsulated within a secure domain with isolated resources and paired with a dedicated domain-visor, which manages the CVM's resources and handles vmexit events. This approach enables fully independent runtime resource management, eliminating reliance on the hypervisor. We also design a CVM-aware interrupt controller to ensure that interrupts are isolated and directed to the appropriate CVM, preventing any cross-domain interference. To support secure domain management, we introduce a Domain Switch Table that separates an isolation layer from a runtime layer to defend against malicious exploitation of the security monitor. We implement the PATRONUS prototype on an open-source RISC-V processor, and our evaluation shows only approximately 8% overhead compared to KVM, while mitigating ten known attack primitives.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "PATRONUS: Decoupling RISC-V Confidential VMs from the Hypervisor via Secure Domain Resource Management",
+      "summary_zh": "The Confidential Virtual Machine (CVM) provides an isolation framework that enables cloud tenants to securely access cloud services, even when the hypervisor is untrusted or potentially compromised. However, the hypervisor can introduce attack primitives, such as interrupt injection or the abuse of address-space identifiers (ASIDs), since runtime resources remain under its control. In this paper, we present PATRONUS, a RISC-V CVM framework that relocates runtime resource management into CVM domains through hardware-software co-design. Specifically, each CVM is encapsulated within a secure domain with isolated resources and paired with a dedicated domain-visor, which manages the CVM's resources and handles vmexit events. This approach enables fully independent runtime resource management, eliminating reliance on the hypervisor. We also design a CVM-aware interrupt controller to ensure that interrupts are isolated and directed to the appropriate CVM, preventing any cross-domain interference. To support secure domain management, we introduce a Domain Switch Table that separates an isolation layer from a runtime layer to defend against malicious exploitation of the security monitor. We implement the PATRONUS prototype on an open-source RISC-V processor, and our evaluation shows only approximately 8% overhead compared to KVM, while mitigating ten known attack primitives.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "58df3dc4f45820a7",
+      "title": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
+      "url": "https://arxiv.org/abs/2612.20499v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-13T07:12:09+00:00",
+      "summary": "The remote procedure call (RPC) is a key inter-process communication mechanism in modern microservice-based hyperscale applications. At many hyperscale providers, the \"RPC tax\" of processing calls is growing faster than compute, driving the adoption of bespoke silicon to optimize RPCs. As contention for such hardware is expected to increase, new scheduling techniques for better hardware utilization are required, including online preemptive scheduling of payloads across CPUs and accelerators. To address this problem, we use extensive profiling information to optimize the scheduling of RPC payloads across CPUs and RPC accelerators under high accelerator contention. We describe and implement novel work-stealing scheduling policies that move payloads from a CPU to an accelerator, potentially redoing work to improve end-to-end latencies. To assess these methods, we built HyperRPCBench, an open-source stress-testing benchmark suite representative of RPC traffic at Google. Using its payloads on both a modern Xeon-based server and accelerators implemented and tested with an open-source RISC-V system, we conduct a design space exploration of accelerator scheduling strategies using an accelerator \"work-steal\" model. We show that big-data processing platform payloads in particular are amenable to work-stealing, improving 99th percentile latency by over 5x without degrading average latency compared to a simple baseline policy. Next, we observe that these policies differ by only 0.3-10.7% from an ideal oracle policy, indicating that they are close to optimal. We demonstrate that the simplest greedy scheduling algorithm is sufficient for the rest of the fleet due to thread switching penalties dominating. Finally, compared to an x86 proof-of-concept, the proposed model achieves a latency difference of less than 17% across all tested payloads.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
+      "summary_zh": "The remote procedure call (RPC) is a key inter-process communication mechanism in modern microservice-based hyperscale applications. At many hyperscale providers, the \"RPC tax\" of processing calls is growing faster than compute, driving the adoption of bespoke silicon to optimize RPCs. As contention for such hardware is expected to increase, new scheduling techniques for better hardware utilization are required, including online preemptive scheduling of payloads across CPUs and accelerators. To address this problem, we use extensive profiling information to optimize the scheduling of RPC payloads across CPUs and RPC accelerators under high accelerator contention. We describe and implement novel work-stealing scheduling policies that move payloads from a CPU to an accelerator, potentially redoing work to improve end-to-end latencies. To assess these methods, we built HyperRPCBench, an open-source stress-testing benchmark suite representative of RPC traffic at Google. Using its payloads on both a modern Xeon-based server and accelerators implemented and tested with an open-source RISC-V system, we conduct a design space exploration of accelerator scheduling strategies using an accelerator \"work-steal\" model. We show that big-data processing platform payloads in particular are amenable to work-stealing, improving 99th percentile latency by over 5x without degrading average latency compared to a simple baseline policy. Next, we observe that these policies differ by only 0.3-10.7% from an ideal oracle policy, indicating that they are close to optimal. We demonstrate that the simplest greedy scheduling algorithm is sufficient for the rest of the fleet due to thread switching penalties dominating. Finally, compared to an x86 proof-of-concept, the proposed model achieves a latency difference of less than 17% across all tested payloads.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "b2997c7c0d7fefb6",
+      "title": "Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs",
+      "url": "https://arxiv.org/abs/2612.20406v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-13T04:03:25+00:00",
+      "summary": "A RISC-V System-on-Chip (SoC) may combine untrusted parts: firmware with memory-safety errors and third-party crypto and interface blocks. Multi-Granular Information Flow Tracking (MG-IFT) gives each part the check that suits its cost. Explicit byte tags, kept in two planes by a RoCC accelerator, protect firmware data at the instruction level. Frozen structural rules flag the AES engine's outputs for review at design time, where gate-level IFT (GLIFT) hardware would add 304% area. Precise GLIFT hardware in the SPI controller, fed each byte's instruction-level tag, checks chip-select and clock timing at run time for 63.5% of the controller's area. Because a flow does not prove a leak, we report what each check shows and misses. Triage flags both AES Trojans we inserted but not the SPI Trojan, which run-time GLIFT flags three transfers before its trigger. In a workload with both policies, all 221 attacks succeed without tags; with them, in simulation and on an FPGA, no attack reply is sent and no benign request raises an instruction-level alarm. Bulk software tags are faster on the board (median 2.1% against 3.8% of a request), so the hardware offers isolation and a trap, not speed.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs",
+      "summary_zh": "A RISC-V System-on-Chip (SoC) may combine untrusted parts: firmware with memory-safety errors and third-party crypto and interface blocks. Multi-Granular Information Flow Tracking (MG-IFT) gives each part the check that suits its cost. Explicit byte tags, kept in two planes by a RoCC accelerator, protect firmware data at the instruction level. Frozen structural rules flag the AES engine's outputs for review at design time, where gate-level IFT (GLIFT) hardware would add 304% area. Precise GLIFT hardware in the SPI controller, fed each byte's instruction-level tag, checks chip-select and clock timing at run time for 63.5% of the controller's area. Because a flow does not prove a leak, we report what each check shows and misses. Triage flags both AES Trojans we inserted but not the SPI Trojan, which run-time GLIFT flags three transfers before its trigger. In a workload with both policies, all 221 attacks succeed without tags; with them, in simulation and on an FPGA, no attack reply is sent and no benign request raises an instruction-level alarm. Bulk software tags are faster on the board (median 2.1% against 3.8% of a request), so the hardware offers isolation and a trap, not speed.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "579fd891eb1ab5d8",
+      "title": "Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems",
+      "url": "https://arxiv.org/abs/2612.19329v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-11T19:58:38+00:00",
+      "summary": "As autonomous vehicles evolve into increasingly interconnected and cooperative systems, they must support multiple, potentially untrusted software components and stakeholders sharing sensing, computation, and I/O resources. This shift toward multi-tenant autonomous systems enables collaborative perception and flexible functionality but introduces fundamental security challenges. Shared resources must remain protected against unauthorized access and interference, even when privileged system software is compromised, without violating stringent real-time latency requirements. Existing hardware-based isolation mechanisms, such as trusted execution environments (TEEs), and software-based access controls lack the combination of fine-grained I/O isolation, temporal exclusivity, and dynamic policy enforcement required by these systems. Addressing these limitations requires a microarchitectural approach that moves security-critical enforcement outside the untrusted software stack while retaining runtime flexibility. We present SAFIRA, a security architecture designed as a dedicated security ECU. SAFIRA enables fine-grained, hardware-enforced access control over shared sensors and I/O resources, supporting static permissions and authenticated runtime policy updates. By combining a hardware I/O isolation module with a minimal trusted runtime for secure context switching and policy management, SAFIRA preserves spatial and temporal isolation even under a fully compromised host operating system, while minimizing enforcement latency and trusted computing base complexity. We implement SAFIRA on an FPGA-based RISC-V platform running Zephyr RTOS with multiple sensor modalities. Our evaluation shows that SAFIRA incurs only 6.45 percent.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems",
+      "summary_zh": "As autonomous vehicles evolve into increasingly interconnected and cooperative systems, they must support multiple, potentially untrusted software components and stakeholders sharing sensing, computation, and I/O resources. This shift toward multi-tenant autonomous systems enables collaborative perception and flexible functionality but introduces fundamental security challenges. Shared resources must remain protected against unauthorized access and interference, even when privileged system software is compromised, without violating stringent real-time latency requirements. Existing hardware-based isolation mechanisms, such as trusted execution environments (TEEs), and software-based access controls lack the combination of fine-grained I/O isolation, temporal exclusivity, and dynamic policy enforcement required by these systems. Addressing these limitations requires a microarchitectural approach that moves security-critical enforcement outside the untrusted software stack while retaining runtime flexibility. We present SAFIRA, a security architecture designed as a dedicated security ECU. SAFIRA enables fine-grained, hardware-enforced access control over shared sensors and I/O resources, supporting static permissions and authenticated runtime policy updates. By combining a hardware I/O isolation module with a minimal trusted runtime for secure context switching and policy management, SAFIRA preserves spatial and temporal isolation even under a fully compromised host operating system, while minimizing enforcement latency and trusted computing base complexity. We implement SAFIRA on an FPGA-based RISC-V platform running Zephyr RTOS with multiple sensor modalities. Our evaluation shows that SAFIRA incurs only 6.45 percent.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "1c9b2f20dc99e156",
+      "title": "κProf: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment",
+      "url": "https://arxiv.org/abs/2612.18536v1",
+      "source": "arXiv RISC-V",
+      "category": "paper",
+      "published_at": "2026-12-11T14:04:07+00:00",
+      "summary": "We introduce $κ$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides instrumentation of code regions, and abstracts hardware performance counters via a minimal API, eliminating the dependence of kernel developers on vendor-specific nomenclature and IDs. Designed for minimal overhead, $κ$Prof embeds easily, even in restrictive environments such as software emulators, and supports cache-resident working sets for isolated core characterization without memory subsystem variability. $κ$Prof thus allows developers to achieve rapid prototyping and optimization in hardware-software co-design scenarios using precise performance feedback in the early chip-design and implementation phase. We validate $κ$Prof as an essential tool for the evolving ecosystem by showcasing systematic evaluations across established and emerging architectures, with our RISC-V case studies achieving sub-1% overhead on GEMM workloads.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.37,
+      "title_zh": "κProf: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment",
+      "summary_zh": "We introduce $κ$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides instrumentation of code regions, and abstracts hardware performance counters via a minimal API, eliminating the dependence of kernel developers on vendor-specific nomenclature and IDs. Designed for minimal overhead, $κ$Prof embeds easily, even in restrictive environments such as software emulators, and supports cache-resident working sets for isolated core characterization without memory subsystem variability. $κ$Prof thus allows developers to achieve rapid prototyping and optimization in hardware-software co-design scenarios using precise performance feedback in the early chip-design and implementation phase. We validate $κ$Prof as an essential tool for the evolving ecosystem by showcasing systematic evaluations across established and emerging architectures, with our RISC-V case studies achieving sub-1% overhead on GEMM workloads.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "e47cebe7f19b6d11",
+      "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-24T01:43:22+00:00",
+      "summary": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+      "summary_zh": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "24f87e62b59fdcfc",
+      "title": "From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026",
+      "url": "https://riscv.org/blog/riscv-advocate-ambassador-guodong-xu/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-12-22T10:48:59+00:00",
+      "summary": "The post From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026 appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026",
+      "summary_zh": "The post From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026 appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "54f7d19715ecf6fa",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-12-11T13:03:43+00:00",
+      "summary": "ISO/IEC JTC 1 has ratified the RISC-V Instruction Set Manual Volumes I and II as ISO/IEC 26791-1 and ISO/IEC 26791-2. Discover why this represents a defining milestone in the evolution of open computing. The post RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "RISC-V ISA手册第一、二卷获批为ISO/IEC 26791国际标准",
+      "summary_zh": "ISO/IEC JTC 1已批准RISC-V指令集手册第一、二卷，分别成为ISO/IEC 26791-1和ISO/IEC 26791-2国际标准，为开放计算架构的规范化演进确立重要里程碑。",
+      "why_it_matters_zh": "这为RISC-V ISA的全球标准化与开放计算演进提供了正式国际标准依据。",
+      "tags_zh": [
+        "RISC-V",
+        "ISO/IEC 26791",
+        "指令集架构",
+        "国际标准",
+        "开放计算"
+      ]
+    },
+    {
+      "id": "1736b368e5f4887f",
+      "title": "V Questions with… Ashling’s Hugh O’Keeffe on Tara, the new agentic AI for embedded debug",
+      "url": "https://riscv.org/blog/v-questions-with-ashling-hugh-okeeffe/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-12-10T19:18:56+00:00",
+      "summary": "Ashling's Hugh O’Keeffe answers five questions on Tara, the company’s new agentic AI for embedded applications, and explains what it enables for RISC-V developers. The post <span class=\"vq-prefix\">V Questions with… </span>Ashling’s Hugh O’Keeffe on Tara, the new agentic AI for embedded debug appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "Ashling谈Tara：面向嵌入式调试的agentic AI",
+      "summary_zh": "Ashling的Hugh O’Keeffe回答五个问题，介绍面向嵌入式应用的新一代agentic AI工具Tara，并说明其对RISC-V开发者的实际意义与支持能力。",
+      "why_it_matters_zh": "Tara将智能体AI引入嵌入式调试场景，或可改变RISC-V开发流程并提升调试效率。",
+      "tags_zh": [
+        "RISC-V",
+        "嵌入式调试",
+        "智能体AI",
+        "Tara",
+        "Ashling"
+      ]
+    },
+    {
+      "id": "01d49d7906e862cf",
+      "title": "And the 2026 RISC-V Advocate of the Year Is…",
+      "url": "https://riscv.org/blog/2026-advocate-year/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-26T07:58:18+00:00",
+      "summary": "The post And the 2026 RISC-V Advocate of the Year Is… appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "And the 2026 RISC-V Advocate of the Year Is…",
+      "summary_zh": "The post And the 2026 RISC-V Advocate of the Year Is… appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "fbec47e859c0fb31",
+      "title": "V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+      "url": "https://riscv.org/blog/v-questions-with-infineon-thomas-schneid/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-19T12:53:36+00:00",
+      "summary": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post <span class=\"vq-prefix\">V Questions with… </span>Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+      "summary_zh": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post <span class=\"vq-prefix\">V Questions with… </span>Infineon’s Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "2fa0a34edfefd951",
+      "title": "V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26",
+      "url": "https://riscv.org/blog/v-questions-with-doug-norton-nick-brown/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-11-17T11:40:16+00:00",
+      "summary": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post <span class=\"vq-prefix\">V Questions with… </span>InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26",
+      "summary_zh": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post <span class=\"vq-prefix\">V Questions with… </span>InspireSemi’s Doug Norton and EPCC’s Dr. Nick Brown, Representing RISC-V at SC26 appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "94bd516d69376ba8",
+      "title": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+      "url": "https://riscv.org/blog/socmake-modular-risc-v-socs-for-radiation-harsh-and-safety-critical-environments/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-20T09:46:58+00:00",
+      "summary": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+      "summary_zh": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "554b83767f7d4c42",
+      "title": "V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone",
+      "url": "https://riscv.org/blog/v-questions-with-damo-academy-jianyi-meng/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-15T19:45:33+00:00",
+      "summary": "Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post <span class=\"vq-prefix\">V Questions with… </span>DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "V Questions with… DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone",
+      "summary_zh": "Alibaba DAMO Academy Chief Scientist Dr. Jianyi Meng on what it took to achieve an on-chip AI milestone for RISC-V, and his hopes for RISC-V Summit China 2026. The post <span class=\"vq-prefix\">V Questions with… </span>DAMO Academy’s Dr. Jianyi Meng on XuanTie’s Qwen-on-RISC-V Milestone appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "ebc8730c32372930",
+      "title": "My RISC-V Mentorship: The Problems Nobody Assigned Me",
+      "url": "https://riscv.org/blog/my-risc-v-mentorship-the-problems-nobody-assigned-me/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-13T18:43:55+00:00",
+      "summary": "The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "My RISC-V Mentorship: The Problems Nobody Assigned Me",
+      "summary_zh": "The post My RISC-V Mentorship: The Problems Nobody Assigned Me appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "e2017a8f5d0a71fc",
+      "title": "5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back",
+      "url": "https://riscv.org/blog/codethink-automakers-software/",
+      "source": "RISC-V International Feed",
+      "category": "news",
+      "published_at": "2026-10-07T14:21:32+00:00",
+      "summary": "Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.32,
+      "title_zh": "5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back",
+      "summary_zh": "Codethink's Paul Sherwood shares his experience on how automakers lose control of software, and how open standards like RISC-V restore independence. The post 5 Ways Automakers Lose Control of Software, and How Open Standards Bring It Back appeared first on RISC-V International .",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "2f9655935a87595c",
+      "title": "rawcache/riscvsim updated on GitHub",
+      "url": "https://github.com/rawcache/riscvsim",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T06:07:36+00:00",
+      "summary": "Step through C, C++, Rust and RISC-V programs in your terminal and see how a processor runs them. Stars: 291.",
+      "tags": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.24,
+      "title_zh": "rawcache/riscvsim updated on GitHub",
+      "summary_zh": "Step through C, C++, Rust and RISC-V programs in your terminal and see how a processor runs them. Stars: 291.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISCV"
+      ]
+    },
+    {
+      "id": "6975cf92bc1d6a81",
+      "title": "Lianshuo-129/RISCV-Pipeline-Cache-Sim updated on GitHub",
+      "url": "https://github.com/Lianshuo-129/RISCV-Pipeline-Cache-Sim",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T05:43:37+00:00",
+      "summary": "用 C 实现的 RISC-V 五级流水线与 Cache 模拟器：汇编器、冒险处理、组相联缓存、LRU 与命中率统计。 Stars: 0.",
+      "tags": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.24,
+      "title_zh": "Lianshuo-129/RISCV-Pipeline-Cache-Sim updated on GitHub",
+      "summary_zh": "用 C 实现的 RISC-V 五级流水线与 Cache 模拟器：汇编器、冒险处理、组相联缓存、LRU 与命中率统计。 Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISCV"
+      ]
+    },
+    {
+      "id": "89977c50f21bd668",
+      "title": "RISCVtestbed/riscvtestbed.github.io updated on GitHub",
+      "url": "https://github.com/RISCVtestbed/riscvtestbed.github.io",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-12T16:00:09+00:00",
+      "summary": "RISC-V testbed Stars: 13.",
+      "tags": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.24,
+      "title_zh": "RISCVtestbed/riscvtestbed.github.io updated on GitHub",
+      "summary_zh": "RISC-V testbed Stars: 13.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V",
+        "RISCV"
+      ]
+    },
+    {
+      "id": "45b491fa739d9a77",
+      "title": "aditiakulk/riscv-pipeline updated on GitHub",
+      "url": "https://github.com/aditiakulk/riscv-pipeline",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-07-06T19:52:00+00:00",
+      "summary": "5-stage pipelined RISC-V CPU core in SystemVerilog with full data/control hazard handling, verified via testbenches and taken through an open-source physical design flow (OpenLane/Sky130). Stars: 0.",
+      "tags": [
+        "RISC-V",
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.24,
+      "title_zh": "GitHub 更新：aditiakulk/riscv-pipeline 五级流水线 CPU 核",
+      "summary_zh": "aditiakulk/riscv-pipeline 是采用 SystemVerilog 实现的五级流水线 RISC-V CPU 核，可处理完整的数据冒险与控制冒险。项目已通过测试平台验证，并走通 OpenLane/Sky130 开源物理设计流程，当前星标数为 0。",
+      "why_it_matters_zh": "项目贯通微架构设计、功能验证与开源物理实现，适合用于 RISC-V CPU 教学和可复现实验。",
+      "tags_zh": [
+        "RISC-V",
+        "CPU 核",
+        "SystemVerilog",
+        "五级流水线",
+        "冒险处理",
+        "OpenLane",
+        "Sky130",
+        "开源物理设计"
+      ]
+    },
+    {
+      "id": "2ba4e654f5934172",
+      "title": "JoshuaZhang7567/riscv-tpu updated on GitHub",
+      "url": "https://github.com/JoshuaZhang7567/riscv-tpu",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T06:06:14+00:00",
+      "summary": "Stars: 0.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "GitHub 更新：JoshuaZhang7567/riscv-tpu",
+      "summary_zh": "JoshuaZhang7567/riscv-tpu 的 GitHub 仓库已更新，但本次资讯仅提供星标数为 0 这一项数据，未说明项目具体功能、技术架构、实现方式、代码变更或验证进展等信息，因此无法判断此次更新的实际范围与完成程度。",
+      "why_it_matters_zh": "该仓库目前仅披露星标数，更新内容和技术细节均缺失，尚不足以评估项目价值。",
+      "tags_zh": [
+        "RISC-V",
+        "TPU",
+        "GitHub",
+        "开源项目"
+      ]
+    },
+    {
+      "id": "05d43d9375569d76",
+      "title": "chetan7670/cva6-risc-v-physical-design updated on GitHub",
+      "url": "https://github.com/chetan7670/cva6-risc-v-physical-design",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T05:17:42+00:00",
+      "summary": "64-bit CVA6 RISC-V Core – 28nm ASIC Physical Design Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "chetan7670/cva6-risc-v-physical-design updated on GitHub",
+      "summary_zh": "64-bit CVA6 RISC-V Core – 28nm ASIC Physical Design Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "692ddd5e8a80ce4c",
+      "title": "OpenXiangShan/XiangShan updated on GitHub",
+      "url": "https://github.com/OpenXiangShan/XiangShan",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T05:10:41+00:00",
+      "summary": "Open-source high-performance RISC-V processor Stars: 7494.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "OpenXiangShan/XiangShan updated on GitHub",
+      "summary_zh": "Open-source high-performance RISC-V processor Stars: 7494.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "5910e5c98b35feb2",
+      "title": "steve-cho0101/heterogeneous-llm-soc updated on GitHub",
+      "url": "https://github.com/steve-cho0101/heterogeneous-llm-soc",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T02:57:21+00:00",
+      "summary": "RISC-V SoC running a small LLM: 2-wide OoO core + int8 NPU + VPU, simulated in Verilator, then on AWS F2 Stars: 1.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "steve-cho0101/heterogeneous-llm-soc updated on GitHub",
+      "summary_zh": "RISC-V SoC running a small LLM: 2-wide OoO core + int8 NPU + VPU, simulated in Verilator, then on AWS F2 Stars: 1.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "c0105b389982eab3",
+      "title": "3more102/ADV-ASIC-OPENSOUCE-RISCV updated on GitHub",
+      "url": "https://github.com/3more102/ADV-ASIC-OPENSOUCE-RISCV",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T00:50:48+00:00",
+      "summary": "Open-source RV32I ASIC versus FPGA timing optimization, reproducible RTL, flows, constraints and verification evidence. Stars: 0.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "3more102/ADV-ASIC-OPENSOUCE-RISCV updated on GitHub",
+      "summary_zh": "Open-source RV32I ASIC versus FPGA timing optimization, reproducible RTL, flows, constraints and verification evidence. Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "6e9b1c06b50b4769",
+      "title": "noescine/misiri-core updated on GitHub",
+      "url": "https://github.com/noescine/misiri-core",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-24T00:22:11+00:00",
+      "summary": "Núcleo RISC-V de 32 bits en Verilog (RV32IM, Zicsr, Zfinx) en el que cada instrucción tarda siempre lo mismo. SoC para la placa Alinx AX7035B (Artix-7) con GPU 2D/3D, HDMI, DDR3, USB 2.0, UART y flash, y MISIRI.exe: escribe en C, simula con los ciclos exactos y carga en la placa. Hecho en México. Stars: 0.",
+      "tags": [
+        "RISC-V"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "noescine/misiri-core updated on GitHub",
+      "summary_zh": "Núcleo RISC-V de 32 bits en Verilog (RV32IM, Zicsr, Zfinx) en el que cada instrucción tarda siempre lo mismo. SoC para la placa Alinx AX7035B (Artix-7) con GPU 2D/3D, HDMI, DDR3, USB 2.0, UART y flash, y MISIRI.exe: escribe en C, simula con los ciclos exactos y carga en la placa. Hecho en México. Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "2806ef238c80428c",
+      "title": "NON-OS/microkernel updated on GitHub",
+      "url": "https://github.com/NON-OS/microkernel",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-23T18:41:01+00:00",
+      "summary": "NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel with STARK-attested capsules, Lean 4 proofs, amnesic sessions, Nym and Tor by default, local LLMs on the CPU, and the Agora, where builders earn NOX. x86_64, aarch64, riscv64. Stars: 220.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "NON-OS/microkernel updated on GitHub",
+      "summary_zh": "NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel with STARK-attested capsules, Lean 4 proofs, amnesic sessions, Nym and Tor by default, local LLMs on the CPU, and the Agora, where builders earn NOX. x86_64, aarch64, riscv64. Stars: 220.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "dd4ce8fb9dd4d379",
+      "title": "egoncha3/thranw-ooo-riscv updated on GitHub",
+      "url": "https://github.com/egoncha3/thranw-ooo-riscv",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-23T14:55:32+00:00",
+      "summary": "Stars: 0.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "egoncha3/thranw-ooo-riscv updated on GitHub",
+      "summary_zh": "Stars: 0.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "e8f5f6201b09edf1",
+      "title": "yoctobyte/pxx updated on GitHub",
+      "url": "https://github.com/yoctobyte/pxx",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-12-14T23:14:24+00:00",
+      "summary": "One from-scratch compiler for Pascal, C and Python: native static binaries for Linux (x86-64, i386, aarch64, arm32, riscv32), wasm32, and ESP32-S3/C3 firmware. Own RTL, ELF writer and linker; self-hosting. Beta 0.1 'Blaise'. Stars: 7.",
+      "tags": [
+        "RISCV"
+      ],
+      "entities": [],
+      "score": 2.12,
+      "title_zh": "yoctobyte/pxx updated on GitHub",
+      "summary_zh": "One from-scratch compiler for Pascal, C and Python: native static binaries for Linux (x86-64, i386, aarch64, arm32, riscv32), wasm32, and ESP32-S3/C3 firmware. Own RTL, ELF writer and linker; self-hosting. Beta 0.1 'Blaise'. Stars: 7.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "RISCV"
+      ]
+    },
+    {
+      "id": "09e71f86aebfbf6a",
+      "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+      "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-23T14:25:10+00:00",
+      "summary": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Snapdragon X Elite testing on an Acer laptop over the past year. The performance of the X2 Elite Extreme has been in good shape and as shown it's looking even better with upcoming Linux kernel patches. But one of the frequent reader questions has been how well the Snapdragon X2 is performing under Windows 11 Arm64 vs. Linux? Here are some benchmarks exploring that question.",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+      "summary_zh": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Snapdragon X Elite testing on an Acer laptop over the past year. The performance of the X2 Elite Extreme has been in good shape and as shown it's looking even better with upcoming Linux kernel patches. But one of the frequent reader questions has been how well the Snapdragon X2 is performing under Windows 11 Arm64 vs. Linux? Here are some benchmarks exploring that question.",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "5312581c28e7efc7",
+      "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
+      "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-23T13:40:29+00:00",
+      "summary": "For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collection. Deficiencies in the GCC compiler targets for bdver2/bdver4 were uncovered by an AI assistant, leading to these GCC patches more than a decade after these AMD CPUs shipped...",
+      "tags": [
+        "GCC"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
+      "summary_zh": "For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collection. Deficiencies in the GCC compiler targets for bdver2/bdver4 were uncovered by an AI assistant, leading to these GCC patches more than a decade after these AMD CPUs shipped...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "GCC"
+      ]
+    },
+    {
+      "id": "d77140572027b438",
+      "title": "Platform Profile Handling Overhauled In Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-22T19:50:57+00:00",
+      "summary": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw performance. The platform profile interface has been exposed via sysfs on supported hardware and convenient UI toggles have worked their way into the major desktop environments. With Linux 7.5, this Platform Profile infrastructure is being reshaped...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "Platform Profile Handling Overhauled In Linux 7.5",
+      "summary_zh": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw performance. The platform profile interface has been exposed via sysfs on supported hardware and convenient UI toggles have worked their way into the major desktop environments. With Linux 7.5, this Platform Profile infrastructure is being reshaped...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "79d482b528bacb64",
+      "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+      "url": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
+      "source": "Phoronix",
+      "category": "tech",
+      "published_at": "2026-12-22T01:35:15+00:00",
+      "summary": "While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer \"KCSAN\" support for Rust...",
+      "tags": [
+        "Linux kernel"
+      ],
+      "entities": [],
+      "score": 1.52,
+      "title_zh": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+      "summary_zh": "While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer \"KCSAN\" support for Rust...",
+      "why_it_matters_zh": "等待中文编辑摘要。",
+      "tags_zh": [
+        "Linux kernel"
+      ]
+    },
+    {
+      "id": "ab75afb9274af531",
+      "title": "denorath-sys/gridnet updated on GitHub",
+      "url": "https://github.com/denorath-sys/gridnet",
+      "source": "GitHub RISC-V repositories",
+      "category": "tech",
+      "published_at": "2026-11-09T06:35:53+00:00",
+      "summary": "Open hardware powerline mesh communication terminal Stars: 5.",
+      "tags": [
+        "open hardware"
+      ],
+      "entities": [],
+      "score": 1.32,
+      "title_zh": "denorath-sys/gridnet在GitHub更新",
+      "summary_zh": "GitHub上的denorath-sys/gridnet仓库已更新。这是一个开放硬件的电力线网状通信终端，目前获得5个Star；现有信息未说明具体更新内容。",
+      "why_it_matters_zh": "该项目结合开放硬件与电力线网状通信，但具体进展、技术细节及部署效果仍待观察。",
+      "tags_zh": [
+        "RISC-V",
+        "开放硬件",
+        "电力线通信",
+        "网状网络",
+        "GitHub"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "source": "CNX Software",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "translation": {
+    "language": "zh-CN",
+    "model": "MiniMax-M3",
+    "translated_items": 5,
+    "total_items": 49,
+    "errors": [
+      "batch 1: MiniMax response did not contain a JSON array",
+      "batch 2: MiniMax response did not contain a JSON array",
+      "batch 3: MiniMax response did not contain a JSON array",
+      "batch 4: MiniMax response did not contain a JSON array",
+      "batch 5: MiniMax response did not contain a JSON array",
+      "batch 6: MiniMax response did not contain a JSON array",
+      "batch 7: MiniMax response did not contain a JSON array",
+      "batch 8: MiniMax response did not contain a JSON array",
+      "batch 9: MiniMax response did not contain a JSON array",
+      "batch 10: MiniMax response did not contain a JSON array",
+      "batch 11: MiniMax response did not contain a JSON array",
+      "batch 13: MiniMax response did not contain a JSON array",
+      "batch 14: MiniMax response did not contain a JSON array",
+      "batch 15: MiniMax response did not contain a JSON array",
+      "batch 16: MiniMax response did not contain a JSON array",
+      "batch 17: MiniMax response did not contain a JSON array",
+      "batch 19: MiniMax response did not contain a JSON array",
+      "batch 20: MiniMax response did not contain a JSON array",
+      "batch 21: MiniMax response did not contain a JSON array",
+      "batch 22: MiniMax response did not contain a JSON array",
+      "batch 23: MiniMax response did not contain a JSON array",
+      "batch 24: MiniMax response did not contain a JSON array"
+    ],
+    "generated_at": "2026-12-24T06:26:35.692447+00:00"
+  }
+}
